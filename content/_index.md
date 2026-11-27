@@ -3,14 +3,28 @@ title = "Law & Tech News"
 
 [extra]
 page_num = 1
-page_count = 23
+page_count = 24
 prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">459 stories on European law, technology regulation and digital rights, latest from 26 November 2026. Every headline links to the original source.</p>
+<p class="news-intro">464 stories on European law, technology regulation and digital rights, latest from 27 November 2026. Every headline links to the original source.</p>
+
+## 27 November 2026
+
+### [Digital Platform Workers Compensation Bill gazetted (Hong Kong)](https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm)
+
+<span class="news-item__source">info.gov.hk</span> Hong Kong gazetted a bill making delivery platforms pay statutory work-injury compensation to riders and buy compulsory insurance; first LegCo reading is on 9 December.
 
 ## 26 November 2026
+
+### [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594)
+
+<span class="news-item__source">ec.europa.eu</span> The CPC Network accepted Temu's commitments to stop fake discounts, fake reviews, pressure selling and forced gamification, after action led by Belgium, Germany and Ireland.
+
+### [Meta moet stoppen met verkoop van camerabril, bepleiten organisaties bij de rechter (Dutch groups ask court to ban Meta camera glasses)](https://www.trouw.nl/binnenland/meta-moet-stoppen-met-verkoop-van-camerabril-bepleiten-organisaties-bij-de-rechter~bd78e210/)
+
+<span class="news-item__source">trouw.nl</span> Consumentenbond, Offlimits and The Firewall asked the Amsterdam court to ban or force changes to Meta's camera glasses over covert filming and AI training; ruling by 24 December. <span class="news-item__discussions"><a href="https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html">[discussion on tweakers]</a></span>
 
 ### [Deutschland verfehlt EU-Frist für besseren Schutz von Lieferfahrern (Germany to miss Platform Work Directive deadline)](https://www.tagesschau.de/investigativ/rbb/lieferdienste-subunternehmer-100.html)
 
@@ -21,6 +35,10 @@ next = "/page/2/"
 ### [Press Release: AMLA consults on methodology for setting AML/CFT fines](https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en)
 
 <span class="news-item__source">amla.europa.eu</span> AMLA opened a consultation on common guidelines for the base amount of AML/CFT fines, as average fines range from €15,000 to €10m across member states; hearing on 12 January 2027.
+
+### [How the European Commission ensures transparency and accountability in the adoption of harmonised standards related to artificial intelligence in the context of the AI Act (Ombudsman decision)](https://www.ombudsman.europa.eu/en/case/en/69839)
+
+<span class="news-item__source">ombudsman.europa.eu</span> The Ombudsman found no maladministration in the Commission's oversight of AI Act harmonised standards, but issued suggestions to make private standard-setting more transparent.
 
 ### [Compte rendu du Conseil des ministres du 25 novembre 2026 (France tables EU-law adaptation bill covering AI Act, EMFA and EHDS)](https://www.elysee.fr/emmanuel-macron/2026/11/25/compte-rendu-du-conseil-des-ministres-du-25-novembre-2026)
 
@@ -35,6 +53,10 @@ next = "/page/2/"
 <span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
 
 ## 24 November 2026
+
+### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
+
+<span class="news-item__source">fincen.gov</span> FinCEN took systems offline after unauthorized access to part of its network, which holds banks' suspicious activity reports, and extended some BSA filing deadlines to 30 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50638276">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1y5dur0/treasurys_fincen_takes_systems_offline_after/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AMLCompliance/comments/1y5gng7/fincen_breach/">[discussion on reddit]</a></span>
 
 ### [Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban (German consumer federation sues Meta and Ray-Ban over smart glasses)](https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban)
 
@@ -83,25 +105,3 @@ next = "/page/2/"
 ### [How Russian money launderers and Italian mobsters put Revolut in the regulatory crosshairs](https://www.ft.com/content/221a6fc4-01ac-48fd-95e8-1efb094c3e8d)
 
 <span class="news-item__source">ft.com</span> Swedish police reviewing €259m of suspected Russia-linked laundering found Revolut the most common channel, with funds mostly sent to Lithuania and Ireland. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573519">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y13qxe/swedish_police_flag_revolut_as_key_channel_for/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/RussiaUkraineBriefing/comments/1y1pxyj/swedish_police_say_money_from_russia_is_being/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/CollapseOfRussia/comments/1y18m48/sweden_suspects_that_russians_are_using/">[discussion on reddit]</a></span>
-
-### [Germany says investors ready to spend €25B to buy TikTok Europe](https://www.politico.eu/article/germany-says-investors-ready-to-spend-e25b-to-buy-tiktok-europe/)
-
-<span class="news-item__source">politico.eu</span> Germany says pan-European investors could pay €25bn for 75–80% of TikTok's EU arm; TikTok called the German-Austrian push "nonsense", citing the DSA and GDPR. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50560795">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50549548">[discussion on hn]</a> <a href="https://www.reddit.com/r/europeanunion/comments/1xzqgn5/tiktok_faces_eu_proposal_for_european_ownership/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/EUnews/comments/1xzn0rf/germany_austria_demand_tiktoks_european_platform/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/TikTok/comments/1y0bmt8/germany_and_austria_call_for_european_control_of/">[discussion on reddit]</a></span>
-
-## 19 November 2026
-
-### [UK court confirms existence of government surveillance order against Apple](https://www.computerweekly.com/news/366654729/UK-court-confirms-existence-of-government-surveillance-order-against-Apple)
-
-<span class="news-item__source">computerweekly.com</span> The Investigatory Powers Tribunal rejected the Home Office's secrecy claim over its Apple encryption order, so Apple's challenge can now be argued largely in open court. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573872">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50562208">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1y0cdvq/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/unitedkingdom/comments/1y0cjhy/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y0xjt4/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/ukpolitics/comments/1y0c7zt/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/apple/comments/1y0dwyu/uk_loses_secrecy_fight_over_apple_backdoor_order/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/20/0129229/uk-government-forced-to-disclose-secret-apple-backdoor-order">[discussion on slashdot]</a></span>
-
-### [Online Safety Amendment (Digital Duty of Care) Bill 2026 – Senate committee report](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/DigitalDutyofCare48P)
-
-<span class="news-item__source">aph.gov.au</span> An Australian Senate committee backed the Digital Duty of Care Bill but urged a private right to sue platforms and a carve-out for low-risk websites.
-
-### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
-
-<span class="news-item__source">edri.org</span> 100 organisations warned EU lawmakers that the Digital Omnibus's GDPR and ePrivacy changes, including legitimate interest for AI training, amount to deregulation.
-
-### [Final Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking)
-
-<span class="news-item__source">dol.gov</span> The US Labor Department replaced its 2024 worker-status test with a control and profit-or-loss focus, making it easier to class gig and platform workers as contractors. <span class="news-item__discussions"><a href="https://www.reddit.com/r/WhatTrumpHasDone/comments/1y0sw2a/trump_administration_makes_it_easier_for/">[discussion on reddit]</a></span>

@@ -4,12 +4,36 @@ template = "index.html"
 
 [extra]
 page_num = 7
-page_count = 23
+page_count = 24
 prev = "/page/6/"
 next = "/page/8/"
 +++
 
+## 27 October 2026
+
+### [CCOO acuerda mejoras laborales para más de 8.000 personas repartidoras con Uber Eats](https://www.ccoo.es/noticia:771055--CCOO_acuerda_mejoras_laborales_para_mas_de_8_000_personas_repartidoras_con_Uber_Eats)
+
+<span class="news-item__source">ccoo.es</span> Uber Eats agreed with CCOO and UGT to move its last 4,286 self-employed riders onto Quinde Crew payrolls by 30 November, with a joint committee on algorithmic management.
+
+### [AI training platform Outlier illegally surveils European platform workers](https://noyb.eu/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers)
+
+<span class="news-item__source">noyb.eu</span> noyb filed 5 GDPR complaints in France, Italy, the Netherlands and Austria over Outlier's trackers and forced biometric checks on its 900,000 AI-training gig workers. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50281071">[discussion on hn]</a></span>
+
+## 26 October 2026
+
+### [Commission brings banks and online platforms together in the fight against online scams](https://digital-strategy.ec.europa.eu/en/news/commission-brings-banks-and-online-platforms-together-fight-against-online-scams)
+
+<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission is consulting banks, trusted flaggers and platforms on a voluntary DSA anti-scam code covering advertiser verification and bank–platform signal sharing.
+
+### [Commission accepts Temu's action plan to remedy the breach of the Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act)
+
+<span class="news-item__source">digital-strategy.ec.europa.eu</span> After its €200m DSA fine, Temu committed to five measures, including a recommender-system review, and must file an interim risk assessment within four months. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50256431">[discussion on hn]</a> <a href="https://www.reddit.com/r/EU_Economics/comments/1xgkr80/temu_falls_into_line_as_eu_backs_its_action_plan/">[discussion on reddit]</a></span>
+
 ## 23 October 2026
+
+### [Now Google says it might use your Gmail and Google Photos data to target ads](https://www.theverge.com/tech/1017600/google-personal-intelligence-privacy-policy-ads-update)
+
+<span class="news-item__source">theverge.com</span> Since 16 October Google's privacy policy lets it target ads using Gmail, Drive and Photos data that users connect to AI Mode via Personal Intelligence. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50214218">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1xdpddf/google_quietly_changes_privacy_policy_so_your/">[discussion on reddit]</a></span>
 
 ### [Meta delays AI business terms amid media sector outcry](https://www.rapporteur.com/news/meta-delays-ai-business-terms-until-20-november/)
 
@@ -76,27 +100,3 @@ next = "/page/8/"
 ### [Google Earth/Google Maps: No publication of images of private property (LG Frankfurt, 2-03 O 388/25)](https://ordentliche-gerichtsbarkeit.hessen.de/presse/keine-veroeffentlichung-von-bildern-eines-privaten-grundstuecks)
 
 <span class="news-item__source">ordentliche-gerichtsbarkeit.hessen.de</span> The Frankfurt Regional Court barred Google from showing 3D aerial images of a private property on Earth and Maps over the owner's objection; Google will appeal. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50216142">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1xbok66/google_needs_consent_to_publish_private_property/">[discussion on reddit]</a></span>
-
-### [EU Cyber Resilience Act: Germany adopts CRA Implementation Act as national enforcement regimes take shape across the EU](https://www.hlc.com/en/publications/eu-cyber-resilience-act-germany-adopts-cra-implementation-act-as-national-enforcement-regimes)
-
-<span class="news-item__source">hlc.com</span> Germany adopted its Cyber Resilience Act Implementation Act, designating the national market surveillance, notifying and CSIRT authorities for CRA enforcement.
-
-### [Clearview AI faces Court of Appeal test of 7.5m pound UK fine](https://ppc.land/clearview-ai-faces-court-of-appeal-test-of-7-5m-pound-uk-fine/)
-
-<span class="news-item__source">ppc.land</span> Clearview AI began a three-day Court of Appeal hearing on whether the ICO could fine it over UK GDPR monitoring of UK residents for foreign police clients.
-
-### [City Attorney secures additional $2.3 million settlement for delivery drivers misclassified by WorkWhile](https://www.sf.gov/news-city-attorney-secures-additional-23-million-settlement-for-delivery-drivers-misclassified-by-workwhile)
-
-<span class="news-item__source">sf.gov</span> A San Francisco court approved a final judgment rejecting WorkWhile's Prop 22 defence; the app must treat all California workers as employees from 2027.
-
-## 19 October 2026
-
-### [WhatsApp's Hidden Notes Told AI Not to Recommend a Regulator](https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions)
-
-<span class="news-item__source">redact.dev</span> Redact found 102 hidden blocks on 80 WhatsApp help pages telling its support AI not to recommend DPAs or cite GDPR; Meta blamed a bug and removed them. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50159341">[discussion on hn]</a> <a href="https://www.reddit.com/r/SecOpsDaily/comments/1xbw905/whatsapps_chatbot_was_given_hidden_instructions/">[discussion on reddit]</a></span>
-
-## 16 October 2026
-
-### [商务部 科技部公告2026年第48号 (MOFCOM Announcement No. 48 on AI technology export controls)](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html)
-
-<span class="news-item__source">mofcom.gov.cn</span> China proposed export controls on 23 AI technologies, including frontier model weights and agents, with pre-export registration in force now; comments close 15 November. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50334038">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50120897">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50127369">[discussion on hn]</a> <a href="https://www.reddit.com/r/LocalLLaMA/comments/1x7g3zq/china_proposes_export_controls_on_23_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/SillyTavernAI/comments/1x7o1f0/chinese_govt_to_prevent_release_of_future_open/">[discussion on reddit]</a></span>
