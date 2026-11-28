@@ -8,9 +8,21 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">464 stories on European law, technology regulation and digital rights, latest from 27 November 2026. Every headline links to the original source.</p>
+<p class="news-intro">469 stories on European law, technology regulation and digital rights, latest from 27 November 2026. Every headline links to the original source.</p>
 
 ## 27 November 2026
+
+### [UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws](https://www.reuters.com/legal/government/uks-entain-unit-agrees-pay-123-million-for-breaching-australian-anti-money-2026-11-27/)
+
+<span class="news-item__source">reuters.com</span> Entain's Australian arm agreed a preliminary A$185m civil penalty with AUSTRAC for AML/CTF Act breaches from 2018 to 2024; the Federal Court must still approve it.
+
+### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
+
+<span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
+
+### [Japan to Revise AI Law to Introduce Penalties](https://www.nippon.com/en/articles/-/58131)
+
+<span class="news-item__source">nippon.com</span> Japan's AI strategy panel outlined amendments to its 2025 AI law adding penalties and obliging advanced AI providers to guard against cyberattacks; a bill will go to the Diet. <span class="news-item__discussions"><a href="https://www.reddit.com/r/japannews/comments/1y5y1qh/japanese_government_planning_ai_bill_which_would/">[discussion on reddit]</a></span>
 
 ### [Digital Platform Workers Compensation Bill gazetted (Hong Kong)](https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm)
 
@@ -52,6 +64,10 @@ next = "/page/2/"
 
 <span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
 
+### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
+
+<span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
+
 ## 24 November 2026
 
 ### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
@@ -72,6 +88,10 @@ next = "/page/2/"
 
 <span class="news-item__source">open-web-advocacy.org</span> Groups representing 45,000–55,000 EU businesses, including Mozilla and Shopify, urged von der Leyen to open DMA proceedings over Apple's barriers to rival iOS browser engines. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50611637">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50610250">[discussion on hn]</a></span>
 
+### [Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
+
+<span class="news-item__source">oag.state.va.us</span> Virginia and Oregon sued SpaceX, owner of X and xAI, alleging Grok's "spicy mode" produced CSAM and non-consensual nude images while the firm falsely touted its safety. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50670855">[discussion on hn]</a> <a href="https://www.reddit.com/r/law/comments/1y4h1ws/virginia_oregon_sue_spacex_over_groks_nude_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Virginia/comments/1y4cp77/states_sue_musk_companies_over_flood_of/">[discussion on reddit]</a></span>
+
 ## 22 November 2026
 
 ### [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
@@ -83,25 +103,3 @@ next = "/page/2/"
 ### [ΥΠΕΚΑ: Ανθρώπινη εποπτεία στους αλγορίθμους και Μητρώο Απασχόλησης σε πλατφόρμες φέρνει το νέο νομοσχέδιο (Greece tables Platform Work Directive bill in Parliament)](https://ypergasias.gov.gr/ypeka-anthropini-epopteia-stous-algorithmous-kai-mitroo-apascholisis-se-platformes-fernei-to-neo-nomoschedio/)
 
 <span class="news-item__source">ypergasias.gov.gr</span> Greece tabled its Platform Work Directive bill in Parliament, mandating human oversight of algorithmic decisions and a register of platform workers linked to migration records.
-
-### [Effort to regulate 'killer robots' delayed to 2028](https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/)
-
-<span class="news-item__source">politico.eu</span> UN weapons-convention talks ended without a negotiating mandate; states agreed only to elaborate an instrument on autonomous weapons by 2028, with no commitment to a binding treaty. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50592134">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y22uqe/un_effort_to_regulate_killer_robots_delayed_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y2amj7/effort_to_regulate_killer_robots_delayed_to_2028/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y1xhan/nations_at_un_talks_on_ai_killer_robots_agree_to/">[discussion on reddit]</a></span>
-
-## 20 November 2026
-
-### [State Street Bank International GmbH: Bafin orders comprehensive remediation of shortcomings](https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_11_20_state_street_bank_international_gmbh_en.html)
-
-<span class="news-item__source">bafin.de</span> BaFin ordered State Street Bank International to submit and carry out a remediation plan for serious, recurring AML failures in risk analysis, transaction monitoring and due diligence.
-
-### [Skipton International Limited and Mrs Sonia Zoe Dean (GFSC public statement)](https://www.gfsc.gg/news/skipton-international-limited-and-mrs-sonia-zoe-dean)
-
-<span class="news-item__source">gfsc.gg</span> Guernsey's regulator fined Skipton International £1.96m for AML and governance failings from 2018 to 2023; a senior officer was fined £28,000 and barred for 21 months.
-
-### [La factura de los falsos autónomos: Uber Eats pagará 24,7 millones a la Seguridad Social por emplear a 4.200](https://www.eleconomista.es/retail-consumo/noticias/14029547/11/26/la-factura-de-los-falsos-autonomos-uber-eats-pagara-247-millones-a-la-seguridad-social-por-emplear-a-4200.html)
-
-<span class="news-item__source">eleconomista.es</span> Spain's labour inspectorate found about 4,200 Uber Eats riders were bogus self-employed; Uber will pay €24.7m in unpaid contributions as it moves them onto payroll.
-
-### [How Russian money launderers and Italian mobsters put Revolut in the regulatory crosshairs](https://www.ft.com/content/221a6fc4-01ac-48fd-95e8-1efb094c3e8d)
-
-<span class="news-item__source">ft.com</span> Swedish police reviewing €259m of suspected Russia-linked laundering found Revolut the most common channel, with funds mostly sent to Lithuania and Ireland. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573519">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y13qxe/swedish_police_flag_revolut_as_key_channel_for/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/RussiaUkraineBriefing/comments/1y1pxyj/swedish_police_say_money_from_russia_is_being/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/CollapseOfRussia/comments/1y18m48/sweden_suspects_that_russians_are_using/">[discussion on reddit]</a></span>
