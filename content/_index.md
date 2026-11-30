@@ -8,7 +8,23 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">474 stories on European law, technology regulation and digital rights, latest from 27 November 2026. Every headline links to the original source.</p>
+<p class="news-intro">478 stories on European law, technology regulation and digital rights, latest from 30 November 2026. Every headline links to the original source.</p>
+
+## 30 November 2026
+
+### [EU: Act Now on Gig Worker Protections](https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections)
+
+<span class="news-item__source">hrw.org</span> HRW urged EU states to transpose the Platform Work Directive by 2 December; only Italy, Slovakia and Estonia have done so and eight have no draft.
+
+### [Alvorlig kritik af Rigspolitiets brug af tredjepartscookies (Danish DPA criticises national police over third-party cookies)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-rigspolitiets-brug-af-tredjepartscookies)
+
+<span class="news-item__source">datatilsynet.dk</span> Datatilsynet found politi.dk shared visitor data with Google via maps, YouTube embeds and reCAPTCHA without informed consent; police have since changed the map and robot check.
+
+## 29 November 2026
+
+### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
+
+<span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
 
 ## 27 November 2026
 
@@ -37,6 +53,10 @@ next = "/page/2/"
 ### [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594)
 
 <span class="news-item__source">ec.europa.eu</span> The CPC Network accepted Temu's commitments to stop fake discounts, fake reviews, pressure selling and forced gamification, after action led by Belgium, Germany and Ireland.
+
+### [Sněmovní tisk 301/4 — amendments to the Czech Platform Work Act (bill clears second reading)](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=4)
+
+<span class="news-item__source">psp.cz</span> Czech MPs completed the second reading of the platform work bill, filing amendments on turnover-based fines and joint liability; the third reading can start 4 December.
 
 ### [Press Release: AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements](https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en)
 
@@ -79,21 +99,3 @@ next = "/page/2/"
 ### [Chat control: Council seeks to bypass EU lawmakers on mass surveillance](https://www.heise.de/en/news/Chat-control-Council-seeks-to-bypass-EU-lawmakers-on-mass-surveillance-11538195.html)
 
 <span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
-
-### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
-
-<span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
-
-## 24 November 2026
-
-### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
-
-<span class="news-item__source">fincen.gov</span> FinCEN took systems offline after unauthorized access to part of its network, which holds banks' suspicious activity reports, and extended some BSA filing deadlines to 30 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50638276">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1y5dur0/treasurys_fincen_takes_systems_offline_after/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AMLCompliance/comments/1y5gng7/fincen_breach/">[discussion on reddit]</a></span>
-
-### [Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban (German consumer federation sues Meta and Ray-Ban over smart glasses)](https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban)
-
-<span class="news-item__source">vzbv.de</span> vzbv sued Luxottica at the Kammergericht for not warning Ray-Ban Meta buyers they become GDPR controllers when filming bystanders, and began proceedings against Meta.
-
-### [Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns)
-
-<span class="news-item__source">oag.ca.gov</span> 42 attorneys general asked a US bankruptcy court to block Character.AI's 1 December auction of chats from 21 million accounts, 2.1 million of them minors', with no privacy duties on the buyer. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50641464">[discussion on hn]</a></span>
