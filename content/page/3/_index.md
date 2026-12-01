@@ -4,12 +4,24 @@ template = "index.html"
 
 [extra]
 page_num = 3
-page_count = 24
+page_count = 25
 prev = "/page/2/"
 next = "/page/4/"
 +++
 
 ## 19 November 2026
+
+### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
+
+<span class="news-item__source">edri.org</span> 100 organisations warned EU lawmakers that the Digital Omnibus's GDPR and ePrivacy changes, including legitimate interest for AI training, amount to deregulation.
+
+### [Final Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking)
+
+<span class="news-item__source">dol.gov</span> The US Labor Department replaced its 2024 worker-status test with a control and profit-or-loss focus, making it easier to class gig and platform workers as contractors. <span class="news-item__discussions"><a href="https://www.reddit.com/r/WhatTrumpHasDone/comments/1y0sw2a/trump_administration_makes_it_easier_for/">[discussion on reddit]</a></span>
+
+### [EU Commission hit by large-scale cyberattack with data leakage unknown](https://www.euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown)
+
+<span class="news-item__source">euronews.com</span> An AI-assisted attack using the ARTEX tool knocked Commission HR and health-insurance systems offline for days; CERT-EU and the EDPS are assessing whether staff data leaked. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50558903">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1y0buwh/eu_targeted_by_cyber_attack_using_ai_no_one_is/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y04e3v/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/geopolitics/comments/1y04fwi/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/cybersecurity/comments/1y0dtq9/european_commission_hit_by_cyberattack_that_may/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html">[discussion on tweakers]</a></span>
 
 ### [Blue Ocean International Bank Pleads Guilty to Conspiracy to Violate the Bank Secrecy Act](https://www.justice.gov/usao-sdfl/pr/blue-ocean-international-bank-pleads-guilty-conspiracy-violate-bank-secrecy-act)
 
@@ -86,17 +98,3 @@ next = "/page/4/"
 ### [Tánaiste announces new transparency measures to strengthen Ireland's anti-money laundering regime](https://www.gov.ie/en/department-of-finance/press-releases/t%C3%A1naiste-announces-new-transparency-measures-to-strengthen-irelands-anti-money-laundering-regime/)
 
 <span class="news-item__source">gov.ie</span> Ireland opened its beneficial ownership registers to journalists, NGOs and others showing a legitimate interest, implementing AMLD6 access rules with privacy safeguards.
-
-## 14 November 2026
-
-### [Nueve sentencias apuntalan la defensa del CEO de Glovo](https://www.expansion.com/empresas/distribucion/2026/11/14/nueve-sentencias-apuntalan-defensa-ceo-glovo.html)
-
-<span class="news-item__source">expansion.com</span> Nine Spanish rulings found Glovo's Flex riders autonomous, voiding €16m in social security dues and €17.2m in fines; the CEO will use them in his false self-employment trial.
-
-### [Lovable: Many Apps Built on the Platform Expose Sensitive Data](https://www.crissyfield.de/research/lovable-en/)
-
-<span class="news-item__source">crissyfield.de</span> Researchers found 7,403 of 24,664 scanned Lovable-built apps exposing tables with emails, plus passport numbers, payment data and 200,000+ chats, with no login needed. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50499017">[discussion on hn]</a></span>
-
-### [Facebook: il Garante Privacy sanziona Meta per 805 milioni di euro](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321080)
-
-<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Meta €805m under ePrivacy for reading Android photo galleries without specific consent, rejecting one-stop-shop; the feature must be off by default in 60 days. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50497009">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50498063">[discussion on hn]</a></span>
