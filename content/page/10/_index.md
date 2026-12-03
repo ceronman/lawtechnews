@@ -11,6 +11,26 @@ next = "/page/11/"
 
 ## 13 October 2026
 
+### [Riigikogu completes first reading of Estonia's Platform Work Act (1003 SE)](https://www.riigikogu.ee/pressiteated/riigikogu-lopetas-nelja-eelnou-esimese-lugemise-2/)
+
+<span class="news-item__source">riigikogu.ee</span> Estonia's Platform Work Act passed first reading; it requires a human to decide account suspensions and bars systems from inferring workers' health, beliefs or union membership.
+
+### [Lithuania Targets Algorithmic Control in Gig Work Rules](https://streamlinefeed.co.ke/news/lithuania-targets-algorithmic-control-in-gig-work-rules)
+
+<span class="news-item__source">streamlinefeed.co.ke</span> Lithuania's Seimas advanced its Platform Work Directive bill 85-0-8, tying worker status to control and requiring human review of account blocks. Committee review follows.
+
+### [Europe’s leaders abandon the race for frontier AI](https://www.politico.eu/article/europe-ai-strategy-frontier-models-us-china/)
+
+<span class="news-item__source">politico.eu</span> EU leaders including von der Leyen are shifting from building frontier AI to promoting adoption; the Commission will hold an Apply AI summit on 16 November. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50092311">[discussion on hn]</a></span>
+
+### [EDPB publishes statement on the data protection challenges of smart glasses](https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en)
+
+<span class="news-item__source">edpb.europa.eu</span> The EDPB adopted a statement saying smart-glasses makers cannot shift GDPR duties to users and should make recording obvious to bystanders, e.g. via LEDs or audio cues.
+
+### [Delivery workers demand stronger protections as Greece prepares to adopt EU platform work directive](https://thepressproject.gr/delivery-workers-demand-stronger-protections-as-greece-prepares-to-adopt-eu-platform-work-directive/)
+
+<span class="news-item__source">thepressproject.gr</span> Fourteen Greek delivery-worker unions urged the Labour Ministry to add employment-status criteria and algorithm transparency in its Platform Work Directive transposition.
+
 ### [Bank of America fined $1.2 billion by US government for failing to police suspicious activity](https://www.reuters.com/legal/legalindustry/bofa-fined-12-billion-by-us-government-failing-police-suspicious-activity-2026-10-13/)
 
 <span class="news-item__source">reuters.com</span> Treasury and the OCC fined Bank of America $1.21bn for failing to report over $5bn in suspicious activity, including a record $750m OCC penalty. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50080613">[discussion on hn]</a></span>
@@ -82,25 +102,3 @@ next = "/page/11/"
 ### [Dati sanitari: il Garante privacy sanziona IQVIA per 7 milioni di euro](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10302141)
 
 <span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined IQVIA €7m because health data on one million patients of 800 GPs was not truly anonymised and allowed re-identification.
-
-### [Ahead of reform: Platform delivery riders denounce opaque system and growing precariousness](https://today.rtl.lu/news/luxembourg/platform-delivery-riders-denounce-opaque-system-and-growing-precariousness-32035163)
-
-<span class="news-item__source">today.rtl.lu</span> Luxembourg's riders' union published a 30-page report urging a Platform Work Directive transposition that also covers algorithmic pricing, penalties and deactivations.
-
-### [119 MEPs Press Commission to Enforce EU Ban on AI 'Nudifier' Systems from First Day](https://eutoday.net/meps-eu-ai-nudifier-ban-enforcement/)
-
-<span class="news-item__source">eutoday.net</span> 119 MEPs asked the Commission and member states to designate enforcers before the AI Act nudifier ban applies on 2 December 2026, and to use the DSA harder.
-
-## 1 October 2026
-
-### [Press Release: AMLA finalises key standards for the private sector](https://www.amla.europa.eu/press-release-amla-finalises-key-standards-private-sector_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA finalised three AMLR standards on customer due diligence, linked transactions and group-wide controls; they apply six months after Commission adoption.
-
-### [Opinion of Advocate General Medina in Case C-12/25 (right to erasure and baptismal registers)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-10/cp260139en.pdf)
-
-<span class="news-item__source">curia.europa.eu</span> Advocate General Medina advised the CJEU that GDPR erasure can in principle apply to baptismal registers, unless the diocese shows overriding legitimate grounds.
-
-### [Lyft agrees to pay California $272.5m in largest-ever wage theft settlement](https://www.theguardian.com/technology/2026/oct/01/lyft-largest-ever-wage-theft-settlement)
-
-<span class="news-item__source">theguardian.com</span> Lyft settled California's misclassification claims for $272.5m, with over $237m going to drivers treated as contractors between 2016 and 2020, subject to court approval.

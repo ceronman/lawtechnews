@@ -9,7 +9,29 @@ prev = "/page/2/"
 next = "/page/4/"
 +++
 
+## 20 November 2026
+
+### [La factura de los falsos autónomos: Uber Eats pagará 24,7 millones a la Seguridad Social por emplear a 4.200](https://www.eleconomista.es/retail-consumo/noticias/14029547/11/26/la-factura-de-los-falsos-autonomos-uber-eats-pagara-247-millones-a-la-seguridad-social-por-emplear-a-4200.html)
+
+<span class="news-item__source">eleconomista.es</span> Spain's labour inspectorate found about 4,200 Uber Eats riders were bogus self-employed; Uber will pay €24.7m in unpaid contributions as it moves them onto payroll.
+
+### [How Russian money launderers and Italian mobsters put Revolut in the regulatory crosshairs](https://www.ft.com/content/221a6fc4-01ac-48fd-95e8-1efb094c3e8d)
+
+<span class="news-item__source">ft.com</span> Swedish police reviewing €259m of suspected Russia-linked laundering found Revolut the most common channel, with funds mostly sent to Lithuania and Ireland. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573519">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y13qxe/swedish_police_flag_revolut_as_key_channel_for/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/RussiaUkraineBriefing/comments/1y1pxyj/swedish_police_say_money_from_russia_is_being/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/CollapseOfRussia/comments/1y18m48/sweden_suspects_that_russians_are_using/">[discussion on reddit]</a></span>
+
+### [Germany says investors ready to spend €25B to buy TikTok Europe](https://www.politico.eu/article/germany-says-investors-ready-to-spend-e25b-to-buy-tiktok-europe/)
+
+<span class="news-item__source">politico.eu</span> Germany says pan-European investors could pay €25bn for 75–80% of TikTok's EU arm; TikTok called the German-Austrian push "nonsense", citing the DSA and GDPR. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50560795">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50549548">[discussion on hn]</a> <a href="https://www.reddit.com/r/europeanunion/comments/1xzqgn5/tiktok_faces_eu_proposal_for_european_ownership/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/EUnews/comments/1xzn0rf/germany_austria_demand_tiktoks_european_platform/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/TikTok/comments/1y0bmt8/germany_and_austria_call_for_european_control_of/">[discussion on reddit]</a></span>
+
 ## 19 November 2026
+
+### [UK court confirms existence of government surveillance order against Apple](https://www.computerweekly.com/news/366654729/UK-court-confirms-existence-of-government-surveillance-order-against-Apple)
+
+<span class="news-item__source">computerweekly.com</span> The Investigatory Powers Tribunal rejected the Home Office's secrecy claim over its Apple encryption order, so Apple's challenge can now be argued largely in open court. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573872">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50562208">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1y0cdvq/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/unitedkingdom/comments/1y0cjhy/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y0xjt4/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/ukpolitics/comments/1y0c7zt/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/apple/comments/1y0dwyu/uk_loses_secrecy_fight_over_apple_backdoor_order/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/20/0129229/uk-government-forced-to-disclose-secret-apple-backdoor-order">[discussion on slashdot]</a></span>
+
+### [Online Safety Amendment (Digital Duty of Care) Bill 2026 – Senate committee report](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/DigitalDutyofCare48P)
+
+<span class="news-item__source">aph.gov.au</span> An Australian Senate committee backed the Digital Duty of Care Bill but urged a private right to sue platforms and a carve-out for low-risk websites.
 
 ### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
 
@@ -74,27 +96,3 @@ next = "/page/4/"
 ### [Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal-products-2026-11-17_en)
 
 <span class="news-item__source">luxembourg.representation.ec.europa.eu</span> The Commission found Temu's product checks, moderation and seller sanctions fail to curb illegal goods under DSA Art. 35; a final decision could cost up to 6% of turnover. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europe/comments/1xyi2xa/commission_preliminarily_finds_temu_in_breach_of/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254616/eu-temu-doet-nog-steeds-niet-genoeg-om-verkoop-illegale-producten-te-stoppen.html">[discussion on tweakers]</a></span>
-
-### [Big Tech must give consumers real choice by complying fully with EU Digital Markets Act](https://www.beuc.eu/press-releases/big-tech-must-give-consumers-real-choice-complying-fully-eu-digital-markets-act)
-
-<span class="news-item__source">beuc.eu</span> BEUC says all six DMA gatekeepers still likely breach the law through nudging interfaces and stalled compliance, and urged the Commission to impose dissuasive fines.
-
-## 16 November 2026
-
-### [Italian court places Revolut unit under supervision over money-laundering](https://www.reuters.com/business/finance/italian-court-places-revolut-unit-under-supervision-over-money-laundering-2026-11-16/)
-
-<span class="news-item__source">reuters.com</span> A Milan court put Revolut's Italian branch under judicial administration for a year after prosecutors found AML failures let mafia-linked clients move €76.5m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50515877">[discussion on hn]</a></span>
-
-### [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold)
-
-<span class="news-item__source">cloud.google.com</span> Google found a Russian-speaking actor's exploit_agent framework turning patches into working exploits with no human involved, aimed at French media and education sites. <span class="news-item__discussions"><a href="https://www.reddit.com/r/worldnews/comments/1xz296l/google_says_russian_speakers_pulled_off_firstever/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/cybersecurity/comments/1xz3uyz/google_says_russianspeaking_hackers_ran_the_first/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1xysd0i/google_says_attackers_built_an_ai_framework_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AI_Agents/comments/1xz1juw/googles_gtig_tracker_describes_multiagent/">[discussion on reddit]</a></span>
-
-### [Commission seeks feedback on draft template for the fundamental rights impact assessment under the AI Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act)
-
-<span class="news-item__source">digital-strategy.ec.europa.eu</span> The AI Office published a draft Article 27 FRIA template for high-risk AI deployers, open for feedback until 15 January 2027; the obligation applies from 2 December 2027.
-
-## 15 November 2026
-
-### [Tánaiste announces new transparency measures to strengthen Ireland's anti-money laundering regime](https://www.gov.ie/en/department-of-finance/press-releases/t%C3%A1naiste-announces-new-transparency-measures-to-strengthen-irelands-anti-money-laundering-regime/)
-
-<span class="news-item__source">gov.ie</span> Ireland opened its beneficial ownership registers to journalists, NGOs and others showing a legitimate interest, implementing AMLD6 access rules with privacy safeguards.

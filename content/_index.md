@@ -8,7 +8,33 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">483 stories on European law, technology regulation and digital rights, latest from 30 November 2026. Every headline links to the original source.</p>
+<p class="news-intro">488 stories on European law, technology regulation and digital rights, latest from 3 December 2026. Every headline links to the original source.</p>
+
+## 3 December 2026
+
+### [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission preliminarily found Meta failed to assess and mitigate scam ads on Facebook and Instagram, citing weak fake-account detection; fines can reach 6% of turnover.
+
+## 2 December 2026
+
+### [Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)
+
+<span class="news-item__source">amla.europa.eu</span> AMLA published final guidelines on business-wide ML/TF risk assessment and ongoing monitoring; they apply from 1 January 2028 and replace the EBA's equivalent guidelines.
+
+### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
+
+<span class="news-item__source">bundesregierung.de</span> Germany's cabinet approved key points to centralise business data-protection supervision at the BfDI, stripping 16 state DPAs of most private-sector oversight; law due by end of 2027.
+
+### [23 member states fail to deliver platform work directive](https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive)
+
+<span class="news-item__source">etuc.org</span> ETUC's observatory found only Slovakia, Italy, Estonia and Lithuania transposed the Platform Work Directive by the 2 December deadline; 23 member states missed it.
+
+## 1 December 2026
+
+### [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro (Italian DPA fines Sicuritalia for tracking guards)](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064)
+
+<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Sicuritalia €2.055m for tracking security guards' location every two minutes for nearly nine years without a union agreement or proper notice.
 
 ## 30 November 2026
 
@@ -77,25 +103,3 @@ next = "/page/2/"
 ### [Meta moet stoppen met verkoop van camerabril, bepleiten organisaties bij de rechter (Dutch groups ask court to ban Meta camera glasses)](https://www.trouw.nl/binnenland/meta-moet-stoppen-met-verkoop-van-camerabril-bepleiten-organisaties-bij-de-rechter~bd78e210/)
 
 <span class="news-item__source">trouw.nl</span> Consumentenbond, Offlimits and The Firewall asked the Amsterdam court to ban or force changes to Meta's camera glasses over covert filming and AI training; ruling by 24 December. <span class="news-item__discussions"><a href="https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html">[discussion on tweakers]</a></span>
-
-### [ICO and DCMS announce launch of independent review into regulator's culture, accountability and governance following former Commissioner resignation](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/ico-and-dcms-announce-launch-of-independent-review-following-former-commissioner-resignation/)
-
-<span class="news-item__source">ico.org.uk</span> DCMS appointed Karon Monaghan KC to review the ICO's culture and governance after John Edwards resigned over misconduct findings; she reports in Q1 2027.
-
-### [Deutschland verfehlt EU-Frist für besseren Schutz von Lieferfahrern (Germany to miss Platform Work Directive deadline)](https://www.tagesschau.de/investigativ/rbb/lieferdienste-subunternehmer-100.html)
-
-<span class="news-item__source">tagesschau.de</span> Germany's labour ministry confirmed it has no draft bill yet to transpose the Platform Work Directive, so it will miss the 2 December deadline; the Commission may open infringement proceedings.
-
-## 25 November 2026
-
-### [Press Release: AMLA consults on methodology for setting AML/CFT fines](https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA opened a consultation on common guidelines for the base amount of AML/CFT fines, as average fines range from €15,000 to €10m across member states; hearing on 12 January 2027.
-
-### [How the European Commission ensures transparency and accountability in the adoption of harmonised standards related to artificial intelligence in the context of the AI Act (Ombudsman decision)](https://www.ombudsman.europa.eu/en/case/en/69839)
-
-<span class="news-item__source">ombudsman.europa.eu</span> The Ombudsman found no maladministration in the Commission's oversight of AI Act harmonised standards, but issued suggestions to make private standard-setting more transparent.
-
-### [Home Office reprimanded after personal information failings at UK border](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/home-office-reprimanded-after-personal-information-failings-at-uk-border/)
-
-<span class="news-item__source">ico.org.uk</span> The ICO reprimanded the Home Office for launching its Helios border system with no way to fix inaccurate records; about 5,000 wrong entries were later removed.
