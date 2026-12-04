@@ -8,7 +8,13 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">488 stories on European law, technology regulation and digital rights, latest from 3 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">493 stories on European law, technology regulation and digital rights, latest from 4 December 2026. Every headline links to the original source.</p>
+
+## 4 December 2026
+
+### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
+
+<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a call for evidence on the DSA's scope, notice-and-action, complaints and out-of-court dispute rules, open until 22 January 2027; the evaluation ends November 2027.
 
 ## 3 December 2026
 
@@ -18,9 +24,17 @@ next = "/page/2/"
 
 ## 2 December 2026
 
+### [To influencere skal fjerne indhold med deres børn (Danish DPA orders two influencers to remove content showing their children)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/dec/to-influencere-skal-fjerne-indhold-med-deres-boern)
+
+<span class="news-item__source">datatilsynet.dk</span> Datatilsynet ordered two influencers to delete posts showing their children, finding no Article 6 GDPR basis; parents' consent was invalid given their own commercial interest.
+
 ### [Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)
 
 <span class="news-item__source">amla.europa.eu</span> AMLA published final guidelines on business-wide ML/TF risk assessment and ongoing monitoring; they apply from 1 January 2028 and replace the EBA's equivalent guidelines.
+
+### [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank)
+
+<span class="news-item__source">fincen.gov</span> FinCEN proposed a Section 311 rule cutting United Bank Limited's UAE branches off from US correspondent banking, alleging they give Iran dollar access for sanctions evasion.
 
 ### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
 
@@ -32,9 +46,17 @@ next = "/page/2/"
 
 ## 1 December 2026
 
+### [Seimas pritarė siūlymams, kaip gerinti darbo platformose sąlygas (Lithuania adopts its Platform Work Directive transposition)](https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296644)
+
+<span class="news-item__source">lrs.lt</span> Lithuania's Seimas adopted Labour Code amendments 93-3-10, basing status on actual control and giving workers algorithm transparency; most rules apply from September 2027, fines from 2028.
+
 ### [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro (Italian DPA fines Sicuritalia for tracking guards)](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064)
 
 <span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Sicuritalia €2.055m for tracking security guards' location every two minutes for nearly nine years without a union agreement or proper notice.
+
+### [Concerns CSAR - December 2026 (scientists' open letter against Chat Control)](https://csa-scientist-open-letter.org/Dec2026)
+
+<span class="news-item__source">csa-scientist-open-letter.org</span> 629 scientists from 34 countries urged the Council and Parliament to reject private-message scanning before the 8 December trilogue, warning detection is unreliable and can frame users. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50727885">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50745313">[discussion on hn]</a></span>
 
 ## 30 November 2026
 
@@ -81,25 +103,3 @@ next = "/page/2/"
 ### [Digital Platform Workers Compensation Bill gazetted (Hong Kong)](https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm)
 
 <span class="news-item__source">info.gov.hk</span> Hong Kong gazetted a bill making delivery platforms pay statutory work-injury compensation to riders and buy compulsory insurance; first LegCo reading is on 9 December.
-
-### [Better fare transparency, support for ComfortDelGro's taxi, private-hire drivers from Dec 1 (Singapore's first platform-worker collective agreements)](https://www.channelnewsasia.com/singapore/taxi-private-hire-drivers-fares-comfortdelgro-zig-6587181)
-
-<span class="news-item__source">channelnewsasia.com</span> ComfortDelGro's Zig signed Singapore's first Platform Workers Act collective agreements, covering 15,000 drivers with itemised pay, suspension appeals and data sharing.
-
-## 26 November 2026
-
-### [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594)
-
-<span class="news-item__source">ec.europa.eu</span> The CPC Network accepted Temu's commitments to stop fake discounts, fake reviews, pressure selling and forced gamification, after action led by Belgium, Germany and Ireland.
-
-### [Sněmovní tisk 301/4 — amendments to the Czech Platform Work Act (bill clears second reading)](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=4)
-
-<span class="news-item__source">psp.cz</span> Czech MPs completed the second reading of the platform work bill, filing amendments on turnover-based fines and joint liability; the third reading can start 4 December.
-
-### [Press Release: AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements](https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA opened consultation until 26 February 2027 on guidelines for AML outsourcing and CDD reliance, stressing obliged entities stay liable; hearing 10 February.
-
-### [Meta moet stoppen met verkoop van camerabril, bepleiten organisaties bij de rechter (Dutch groups ask court to ban Meta camera glasses)](https://www.trouw.nl/binnenland/meta-moet-stoppen-met-verkoop-van-camerabril-bepleiten-organisaties-bij-de-rechter~bd78e210/)
-
-<span class="news-item__source">trouw.nl</span> Consumentenbond, Offlimits and The Firewall asked the Amsterdam court to ban or force changes to Meta's camera glasses over covert filming and AI training; ruling by 24 December. <span class="news-item__discussions"><a href="https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html">[discussion on tweakers]</a></span>
