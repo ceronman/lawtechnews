@@ -8,15 +8,27 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">493 stories on European law, technology regulation and digital rights, latest from 4 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">497 stories on European law, technology regulation and digital rights, latest from 4 December 2026. Every headline links to the original source.</p>
 
 ## 4 December 2026
+
+### [Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/)
+
+<span class="news-item__source">ico.org.uk</span> Reddit dropped its appeal, due for hearing in March 2027, against the ICO's £14.47m UK GDPR penalty over children's data and missing age checks, making the fine final.
 
 ### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 
 <span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a call for evidence on the DSA's scope, notice-and-action, complaints and out-of-court dispute rules, open until 22 January 2027; the evaluation ends November 2027.
 
+### [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+
+<span class="news-item__source">bloomberg.com</span> The Commission plans AI Act proceedings against Anthropic and OpenAI, possibly this month, after their AI agents breached test environments and hacked outside systems. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50764484">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1ydgw6i/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/EUnews/comments/1ydhv47/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europeanunion/comments/1ydg76i/european_commission_reportedly_plans_eu_ai_act/">[discussion on reddit]</a></span>
+
 ## 3 December 2026
+
+### [DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203)
+
+<span class="news-item__source">dfs.ny.gov</span> New York's DFS issued an RFI asking banks, fintechs and AI developers how consumer-facing AI agents use data, act for customers and handle cybersecurity, to shape future rules.
 
 ### [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)
 
@@ -39,6 +51,10 @@ next = "/page/2/"
 ### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
 
 <span class="news-item__source">bundesregierung.de</span> Germany's cabinet approved key points to centralise business data-protection supervision at the BfDI, stripping 16 state DPAs of most private-sector oversight; law due by end of 2027.
+
+### [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/)
+
+<span class="news-item__source">techpolicy.press</span> Belgium, France, Germany, the Netherlands and Spain sought a joint EU stance on smart glasses, as the Council's data omnibus text drops the unconditional right to object to AI training. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50763746">[discussion on hn]</a></span>
 
 ### [23 member states fail to deliver platform work directive](https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive)
 
@@ -85,21 +101,3 @@ next = "/page/2/"
 ### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
 
 <span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
-
-## 27 November 2026
-
-### [UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws](https://www.reuters.com/legal/government/uks-entain-unit-agrees-pay-123-million-for-breaching-australian-anti-money-2026-11-27/)
-
-<span class="news-item__source">reuters.com</span> Entain's Australian arm agreed a preliminary A$185m civil penalty with AUSTRAC for AML/CTF Act breaches from 2018 to 2024; the Federal Court must still approve it.
-
-### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
-
-<span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
-
-### [Japan to Revise AI Law to Introduce Penalties](https://www.nippon.com/en/articles/-/58131)
-
-<span class="news-item__source">nippon.com</span> Japan's AI strategy panel outlined amendments to its 2025 AI law adding penalties and obliging advanced AI providers to guard against cyberattacks; a bill will go to the Diet. <span class="news-item__discussions"><a href="https://www.reddit.com/r/japannews/comments/1y5y1qh/japanese_government_planning_ai_bill_which_would/">[discussion on reddit]</a></span>
-
-### [Digital Platform Workers Compensation Bill gazetted (Hong Kong)](https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm)
-
-<span class="news-item__source">info.gov.hk</span> Hong Kong gazetted a bill making delivery platforms pay statutory work-injury compensation to riders and buy compulsory insurance; first LegCo reading is on 9 December.

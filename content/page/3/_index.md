@@ -9,6 +9,26 @@ prev = "/page/2/"
 next = "/page/4/"
 +++
 
+## 24 November 2026
+
+### [Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns)
+
+<span class="news-item__source">oag.ca.gov</span> 42 attorneys general asked a US bankruptcy court to block Character.AI's 1 December auction of chats from 21 million accounts, 2.1 million of them minors', with no privacy duties on the buyer. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50641464">[discussion on hn]</a></span>
+
+### [As Consumers Begin Their Holiday Shopping Season, Governor Hochul Signs Five-Year Ban on AI Chatbot Toys](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot)
+
+<span class="news-item__source">governor.ny.gov</span> New York banned making and selling toys with built-in AI chatbots for five years from early 2027, with Attorney General fines up to $15,000 a day per violation. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50635246">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50644909">[discussion on hn]</a> <a href="https://www.reddit.com/r/UpliftingNews/comments/1y52w8v/new_york_bans_talking_ai_stuffed_animals_and/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y62cm6/new_york_just_banned_talking_toys_that_run_on_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/nottheonion/comments/1y58dbq/new_york_bans_talking_ai_stuffed_animals_and/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/accelerate/comments/1y6ieg3/new_york_has_introduced_a_fiveyear_ban_on_the/">[discussion on reddit]</a> <a href="https://slashdot.org/story/26/11/25/0455230/new-york-bans-ai-toys-for-5-years">[discussion on slashdot]</a></span>
+
+## 23 November 2026
+
+### [Europe Rallies for a Free and Competitive Web on iOS](https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/)
+
+<span class="news-item__source">open-web-advocacy.org</span> Groups representing 45,000–55,000 EU businesses, including Mozilla and Shopify, urged von der Leyen to open DMA proceedings over Apple's barriers to rival iOS browser engines. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50611637">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50610250">[discussion on hn]</a></span>
+
+### [Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
+
+<span class="news-item__source">oag.state.va.us</span> Virginia and Oregon sued SpaceX, owner of X and xAI, alleging Grok's "spicy mode" produced CSAM and non-consensual nude images while the firm falsely touted its safety. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50670855">[discussion on hn]</a> <a href="https://www.reddit.com/r/law/comments/1y4h1ws/virginia_oregon_sue_spacex_over_groks_nude_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Virginia/comments/1y4cp77/states_sue_musk_companies_over_flood_of/">[discussion on reddit]</a></span>
+
 ## 22 November 2026
 
 ### [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
@@ -80,23 +100,3 @@ next = "/page/4/"
 ### [Advocate General Medina: A social network is not free when you pay with your data to use it](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260169en.pdf)
 
 <span class="news-item__source">curia.europa.eu</span> AG Medina said handing over personal data for commercial use is payment under the Unfair Commercial Practices Directive, so Facebook can't be advertised as "free".
-
-## 18 November 2026
-
-### [Riigikogu võttis vastu platvormitöö tingimusi parandava seaduse (Estonia adopts its Platform Work Act)](https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-platvormitoo-tingimusi-parandava-seaduse/)
-
-<span class="news-item__source">riigikogu.ee</span> Estonia's parliament adopted its Platform Work Directive transposition 51–22 at minimum level; workers get a human review of automated decisions within 14 days.
-
-### [FI ger Northmill Bank en anmärkning och en sanktionsavgift (Sweden fines Northmill Bank for AML breaches)](https://www.fi.se/sv/publicerat/sanktioner/finansiella-foretag/2026/fi-ger-northmill-bank-en-anmarkning-och-en-sanktionsavgift/)
-
-<span class="news-item__source">fi.se</span> Sweden's FI fined Northmill Bank SEK 20m for AML breaches in risk assessments, customer due diligence and monitoring of third-party deposits during 2023.
-
-### [Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d'euros](https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros)
-
-<span class="news-item__source">cnil.fr</span> The CNIL fined Macif Vie €5m for storing 1.8m customer passwords in plain text, sharing database logins among staff and keeping contact-form data for over 10 years. <span class="news-item__discussions"><a href="https://www.reddit.com/r/france/comments/1xzertf/la_cnil_inflige_5_millions_deuros_damende_%C3%A0_la/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europe/comments/1xz9ebz/cnil_fines_unnamed_life_insurer_5m_over_18m/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Numerama/comments/1xzfl7h/la_cnil_cache_le_nom_dune_entreprise_qui_stockait/">[discussion on reddit]</a> <a href="https://linuxfr.org/users/tkr/liens/conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-sanction-de-5-millions-d-euros">[discussion on linuxfr]</a></span>
-
-## 17 November 2026
-
-### [Processing of personal data by Europol: the Court of Justice confirms that the EDPS action against the amendment of the Europol regulation is inadmissible](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260165en.pdf)
-
-<span class="news-item__source">curia.europa.eu</span> The Court of Justice upheld the dismissal of the EDPS's challenge to rules letting Europol keep uncategorised personal data, finding the EDPS lacked standing.

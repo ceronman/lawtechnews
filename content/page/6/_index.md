@@ -9,7 +9,25 @@ prev = "/page/5/"
 next = "/page/7/"
 +++
 
+## 10 November 2026
+
+### [Alvorlig kritik af brug af lokationsdata i indkøbsapps (Danish DPA criticises Coop and Meny apps over location data)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-brug-af-lokationsdata-i-indkoebsapps)
+
+<span class="news-item__source">datatilsynet.dk</span> Datatilsynet seriously criticised Coop and Dagrofa for reading shoppers' phone location in scan-and-pay apps without consent; Coop's red "Accept all" cookie button also failed. No fines.
+
 ## 9 November 2026
+
+### [PLFSS 2027 : un amendement du gouvernement propose le rattachement des livreurs et chauffeurs VTC à la branche AT-MP](https://www.aefinfo.fr/depeche/759950-plfss-2027-un-amendement-du-gouvernement-propose-le-rattachement-des-livreurs-et-chauffeurs-vtc-a-la-branche-at-mp)
+
+<span class="news-item__source">aefinfo.fr</span> France's government tabled a Senate amendment to the 2027 social security bill making platform riders and VTC drivers compulsorily covered by the work-accident branch.
+
+### [Nordea comments on verdict in case about anti-money laundering measures from 2012 to 2015](https://www.nordea.com/en/news/nordea-comments-on-verdict-in-case-about-anti-money-laundering-measures-from-2012-to-2015)
+
+<span class="news-item__source">nordea.com</span> Copenhagen City Court acquitted Nordea on 5 of 7 AML counts over its 2012-15 controls and fined it DKK 155m, far below the DKK 6.6bn prosecutors sought. <span class="news-item__discussions"><a href="https://www.reddit.com/r/Denmark/comments/1xrpq01/nu_falder_dommen_over_nordea_i_historisk/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/TrueCrimeDK/comments/1xrq2in/nordea_i_historisk_sag_om_hvidvask/">[discussion on reddit]</a></span>
+
+### [Google Gemini routes personal Drive files and emails to human annotators](https://github.com/thisisme6598/gemini_files/)
+
+<span class="news-item__source">github.com</span> Google's help pages now say Gmail and Drive data in Gemini Connected Apps may be human reviewed and used for AI training, reversing a 2023 pledge; tests show emails pulled in unprompted. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50429426">[discussion on hn]</a></span>
 
 ### [Google challenges €403m fine over processing of user location data](https://www.irishtimes.com/crime-law/courts/2026/11/09/google-challenges-403m-fine-over-processing-of-user-location-data/)
 
@@ -80,19 +98,3 @@ next = "/page/7/"
 ### [Judgment of the Court in Case C-205/25 Bayerisches Landesamt für Datenschutzaufsicht (complainants' right of access to DPA files)](https://curia.europa.eu/juris/liste.jsf?num=C-205/25&language=en)
 
 <span class="news-item__source">curia.europa.eu</span> The CJEU held that a DPA handling a GDPR complaint is a controller and must give the complainant Article 15 access to their data; national laws barring this are precluded.
-
-### [Government submits proposal for Platform Work Act](https://valtioneuvosto.fi/en/-/1410877/government-submits-proposal-for-platform-work-act)
-
-<span class="news-item__source">valtioneuvosto.fi</span> Finland's government sent Parliament its Platform Work Act, introducing a legal presumption of employment and more transparency on how algorithms organise platform work.
-
-### [France, US clash over G7 effort on AI safety](https://www.politico.eu/article/france-us-clash-ai-safety-talks-a-g7/)
-
-<span class="news-item__source">politico.eu</span> The US blocked a French push for a G7 group to test frontier AI and share incident data, calling it unnecessary bureaucracy; France plans to resume talks in December. <span class="news-item__discussions"><a href="https://www.reddit.com/r/EUnews/comments/1xop6w3/france_us_clash_over_g7_effort_on_ai_safety/">[discussion on reddit]</a></span>
-
-### [FINRA Fines Webull $4.2 Million for Anti-Money Laundering and Best Execution Violations](https://www.finra.org/media-center/newsreleases/2026/finra-fines-webull-42-million-anti-money-laundering-and-best)
-
-<span class="news-item__source">finra.org</span> Webull opened 120,000+ accounts without reasonable ID checks, some backed by landscape photos instead of IDs, and missed suspicious transfers; it must certify AML remediation.
-
-### [El juez rechaza el recurso del jefe de Glovo y mantiene su decisión de enviarlo a juicio](https://www.infobae.com/espana/agencias/2026/11/05/el-juez-rechaza-el-recurso-del-jefe-de-glovo-y-mantiene-su-decision-de-enviarlo-a-juicio/)
-
-<span class="news-item__source">infobae.com</span> A Barcelona judge rejected Óscar Pierre's bid to annul the case, keeping him headed for trial for employing riders as false self-employed despite inspectorate orders.
