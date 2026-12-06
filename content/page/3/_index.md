@@ -4,12 +4,34 @@ template = "index.html"
 
 [extra]
 page_num = 3
-page_count = 25
+page_count = 26
 prev = "/page/2/"
 next = "/page/4/"
 +++
 
+## 25 November 2026
+
+### [Commission proposes Quantum Act and new Sovereign Tech Equity Fund](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2567)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission proposed a Quantum Act coordinating the EU's move to post-quantum cryptography via readiness monitoring and procurement safeguards, plus a Sovereign Tech Equity Fund.
+
+### [Chat control: Council seeks to bypass EU lawmakers on mass surveillance](https://www.heise.de/en/news/Chat-control-Council-seeks-to-bypass-EU-lawmakers-on-mass-surveillance-11538195.html)
+
+<span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
+
+### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
+
+<span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
+
 ## 24 November 2026
+
+### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
+
+<span class="news-item__source">fincen.gov</span> FinCEN took systems offline after unauthorized access to part of its network, which holds banks' suspicious activity reports, and extended some BSA filing deadlines to 30 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50638276">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1y5dur0/treasurys_fincen_takes_systems_offline_after/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AMLCompliance/comments/1y5gng7/fincen_breach/">[discussion on reddit]</a></span>
+
+### [Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban (German consumer federation sues Meta and Ray-Ban over smart glasses)](https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban)
+
+<span class="news-item__source">vzbv.de</span> vzbv sued Luxottica at the Kammergericht for not warning Ray-Ban Meta buyers they become GDPR controllers when filming bystanders, and began proceedings against Meta.
 
 ### [Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns)
 
@@ -80,23 +102,3 @@ next = "/page/4/"
 ### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
 
 <span class="news-item__source">edri.org</span> 100 organisations warned EU lawmakers that the Digital Omnibus's GDPR and ePrivacy changes, including legitimate interest for AI training, amount to deregulation.
-
-### [Final Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking)
-
-<span class="news-item__source">dol.gov</span> The US Labor Department replaced its 2024 worker-status test with a control and profit-or-loss focus, making it easier to class gig and platform workers as contractors. <span class="news-item__discussions"><a href="https://www.reddit.com/r/WhatTrumpHasDone/comments/1y0sw2a/trump_administration_makes_it_easier_for/">[discussion on reddit]</a></span>
-
-### [EU Commission hit by large-scale cyberattack with data leakage unknown](https://www.euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown)
-
-<span class="news-item__source">euronews.com</span> An AI-assisted attack using the ARTEX tool knocked Commission HR and health-insurance systems offline for days; CERT-EU and the EDPS are assessing whether staff data leaked. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50558903">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1y0buwh/eu_targeted_by_cyber_attack_using_ai_no_one_is/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y04e3v/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/geopolitics/comments/1y04fwi/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/cybersecurity/comments/1y0dtq9/european_commission_hit_by_cyberattack_that_may/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html">[discussion on tweakers]</a></span>
-
-### [Blue Ocean International Bank Pleads Guilty to Conspiracy to Violate the Bank Secrecy Act](https://www.justice.gov/usao-sdfl/pr/blue-ocean-international-bank-pleads-guilty-conspiracy-violate-bank-secrecy-act)
-
-<span class="news-item__source">justice.gov</span> The Puerto Rico bank admitted deliberately not filing suspicious activity reports from 2016 to 2022 despite a regulator's consent order, and will forfeit nearly $3.63m.
-
-### [AP raadt aankoop AI-camerabrillen af: ernstige risico's voor gebruikers en omstanders (Dutch DPA advises against buying AI camera glasses)](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders)
-
-<span class="news-item__source">autoriteitpersoonsgegevens.nl</span> The Dutch DPA tested six AI camera glasses, found easily hidden recording lights, security holes and dangerous advice, and told consumers not to buy them. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50572902">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50569465">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1y17j1e/dont_buy_smart_glasses_dutch_data_watchdog_advises/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AIDangers/comments/1y3adkz/dutch_watchdog_warns_against_buying_ai_camera/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254706/nederlandse-privacywaakhond-raadt-ai-camerabrillen-af-na-zorgwekkende-tests.html">[discussion on tweakers]</a></span>
-
-### [Advocate General Medina: A social network is not free when you pay with your data to use it](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260169en.pdf)
-
-<span class="news-item__source">curia.europa.eu</span> AG Medina said handing over personal data for commercial use is payment under the Unfair Commercial Practices Directive, so Facebook can't be advertised as "free".

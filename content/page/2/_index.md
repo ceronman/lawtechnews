@@ -4,10 +4,34 @@ template = "index.html"
 
 [extra]
 page_num = 2
-page_count = 25
+page_count = 26
 prev = "/"
 next = "/page/3/"
 +++
+
+## 30 November 2026
+
+### [Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission made binding Meta's pledge to cut Facebook and Instagram illegal-content reporting from up to 20 clicks to two and fix appeals; Meta has four months to comply. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europeanunion/comments/1y97pxy/meta_agrees_to_cut_eu_contentreporting_process_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/actutech/comments/1y97vm1/meta_sengage_%C3%A0_permettre_la_signalation_de/">[discussion on reddit]</a> <a href="https://news.ycombinator.com/item?id=50702972">[discussion on hn]</a> <a href="https://meta.slashdot.org/story/26/11/30/1748236/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine">[discussion on slashdot]</a></span>
+
+### [Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say](https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/)
+
+<span class="news-item__source">reuters.com</span> The Commission is set to designate AWS and Microsoft Azure as DMA gatekeepers, likely in December, adding new cloud-specific obligations to the existing ones. <span class="news-item__discussions"><a href="https://www.reddit.com/r/technology/comments/1y9nqmm/amazon_microsoft_cloud_units_to_fall_under_new/">[discussion on reddit]</a></span>
+
+### [Alvorlig kritik af Rigspolitiets brug af tredjepartscookies (Danish DPA criticises national police over third-party cookies)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-rigspolitiets-brug-af-tredjepartscookies)
+
+<span class="news-item__source">datatilsynet.dk</span> Datatilsynet found politi.dk shared visitor data with Google via maps, YouTube embeds and reCAPTCHA without informed consent; police have since changed the map and robot check.
+
+### [AI Act Article 5: Prohibited AI practices (nudifier and CSAM bans apply from 2 December 2026)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)
+
+<span class="news-item__source">ai-act-service-desk.ec.europa.eu</span> From 2 December the AI Act bans AI systems that generate non-consensual intimate images or CSAM without reliable safeguards; fines reach €35m or 7% of turnover.
+
+## 29 November 2026
+
+### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
+
+<span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
 
 ## 27 November 2026
 
@@ -74,25 +98,3 @@ next = "/page/3/"
 ### [Compte rendu du Conseil des ministres du 25 novembre 2026 (France tables EU-law adaptation bill covering AI Act, EMFA and EHDS)](https://www.elysee.fr/emmanuel-macron/2026/11/25/compte-rendu-du-conseil-des-ministres-du-25-novembre-2026)
 
 <span class="news-item__source">elysee.fr</span> France's cabinet adopted a bill aligning national law with 54 EU texts, including AI Act delegated acts, ARCOM enforcement of the Media Freedom Act and European Health Data Space governance.
-
-### [Commission proposes Quantum Act and new Sovereign Tech Equity Fund](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2567)
-
-<span class="news-item__source">ec.europa.eu</span> The Commission proposed a Quantum Act coordinating the EU's move to post-quantum cryptography via readiness monitoring and procurement safeguards, plus a Sovereign Tech Equity Fund.
-
-### [Chat control: Council seeks to bypass EU lawmakers on mass surveillance](https://www.heise.de/en/news/Chat-control-Council-seeks-to-bypass-EU-lawmakers-on-mass-surveillance-11538195.html)
-
-<span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
-
-### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
-
-<span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
-
-## 24 November 2026
-
-### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
-
-<span class="news-item__source">fincen.gov</span> FinCEN took systems offline after unauthorized access to part of its network, which holds banks' suspicious activity reports, and extended some BSA filing deadlines to 30 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50638276">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1y5dur0/treasurys_fincen_takes_systems_offline_after/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AMLCompliance/comments/1y5gng7/fincen_breach/">[discussion on reddit]</a></span>
-
-### [Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban (German consumer federation sues Meta and Ray-Ban over smart glasses)](https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban)
-
-<span class="news-item__source">vzbv.de</span> vzbv sued Luxottica at the Kammergericht for not warning Ray-Ban Meta buyers they become GDPR controllers when filming bystanders, and began proceedings against Meta.

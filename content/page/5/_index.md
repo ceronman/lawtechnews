@@ -4,12 +4,34 @@ template = "index.html"
 
 [extra]
 page_num = 5
-page_count = 25
+page_count = 26
 prev = "/page/4/"
 next = "/page/6/"
 +++
 
+## 14 November 2026
+
+### [Lovable: Many Apps Built on the Platform Expose Sensitive Data](https://www.crissyfield.de/research/lovable-en/)
+
+<span class="news-item__source">crissyfield.de</span> Researchers found 7,403 of 24,664 scanned Lovable-built apps exposing tables with emails, plus passport numbers, payment data and 200,000+ chats, with no login needed. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50499017">[discussion on hn]</a></span>
+
+### [Facebook: il Garante Privacy sanziona Meta per 805 milioni di euro](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321080)
+
+<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Meta €805m under ePrivacy for reading Android photo galleries without specific consent, rejecting one-stop-shop; the feature must be off by default in 60 days. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50497009">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50498063">[discussion on hn]</a></span>
+
+### [Decreto legislativo 2 novembre 2026, n. 208 (Italian Platform Work Directive transposition)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026;208)
+
+<span class="news-item__source">normattiva.it</span> Italy published its Platform Work Directive decree: work is presumed employment where platforms direct or control it, and algorithm-only decisions are barred from 2 December.
+
 ## 13 November 2026
+
+### [Remarks by President António Costa at the press conference following the informal meeting of Heads of State or Government of 13 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/11/13/remarks-by-president-antonio-costa-at-the-press-conference-following-the-informal-meeting-of-heads-of-state-or-government-of-13-november-2026/)
+
+<span class="news-item__source">consilium.europa.eu</span> EU leaders held their first in-depth AI debate in Dublin, backing more investment and global AI governance; AI will headline the 2027 Social Summit. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europe/comments/1xv91ko/godfather_of_ai_to_warn_eu_leaders_it_could_kill/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technews/comments/1xvqdhu/godfather_of_ai_to_warn_eu_leaders_it_could_kill/">[discussion on reddit]</a></span>
+
+### [Prudential Authority imposes administrative sanctions on The Standard Bank of South Africa Limited](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/sanction-sbsa)
+
+<span class="news-item__source">resbank.co.za</span> South Africa's Prudential Authority fined Standard Bank R17m (R5m suspended) under the FIC Act after it skipped customer due diligence on 34% of sampled money-transfer files. <span class="news-item__discussions"><a href="https://mybroadband.co.za/forum/threads/standard-bank-hit-with-r17-million-fine.1351028/">[discussion on mybroadband]</a> <a href="https://mybroadband.co.za/forum/threads/standard-bank-hit-with-a-r17-million-fine-and-administrative-sanctions.1350907/">[discussion on mybroadband]</a></span>
 
 ### [Prezydent podpisał sześć ustaw, jedną zawetował (Polish President vetoes second DSA implementation bill)](https://www.prezydent.pl/prawo/ustawy-zawetowane/prezydent-podpisal-szesc-ustaw-jedna-zawetowal,129977)
 
@@ -76,23 +98,3 @@ next = "/page/6/"
 ### [Macron wants AI banned wherever it threatens children](https://www.euronews.com/2026/11/10/macron-wants-ai-banned-wherever-it-threatens-children)
 
 <span class="news-item__source">euronews.com</span> Macron said AI uses that threaten children's mental health must be banned, as France readies a charter binding OpenAI and Anthropic to pre-audit models before children use them.
-
-### [Italian DPA fines Wind Tre EUR 1,7 million for data security failures affecting over 365 000 customers](https://www.edpb.europa.eu/news/italian-dpa-fines-wind-tre-eur-17-million-for-data-security-failures-affecting-over-365-000_en)
-
-<span class="news-item__source">edpb.europa.eu</span> Italy's Garante fined Wind Tre €1.7m after social engineers at two shops got remote access, exposing 365,000 customers' data, 41,359 with payment details.
-
-### [Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR (final version 2.0)](https://www.edpb.europa.eu/documents/guideline/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en)
-
-<span class="news-item__source">edpb.europa.eu</span> The EDPB finalised its legitimate-interest guidelines: necessity and balancing tests must both be passed, and Art. 6(1)(f) cannot justify solely automated decisions.
-
-### [Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices](https://www.ftc.gov/news-events/news/press-releases/2026/11/five-states-join-ftc-lawsuit-alleging-hims-hers-engaged-deceptive-unlawful-privacy-practices)
-
-<span class="news-item__source">ftc.gov</span> Arizona, Florida, Nebraska, Ohio and Wisconsin joined the FTC's suit alleging Hims & Hers shared customers' health data with Meta and Snap despite privacy promises.
-
-### [FINMA publishes partially revised FINMA Anti-Money Laundering Ordinance](https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/)
-
-<span class="news-item__source">finma.ch</span> FINMA finalised its revised Anti-Money Laundering Ordinance, aligning it with the amended AMLA ahead of Switzerland's FATF evaluation; it takes effect on 1 January 2027.
-
-### [Commission invites views on draft revised election guidelines under Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-invites-views-draft-revised-election-guidelines-under-digital-services-act)
-
-<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a consultation until 23 November on revised DSA election guidelines for VLOPs, adding measures on generative AI, recommender systems and candidate protection.

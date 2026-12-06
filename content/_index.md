@@ -3,18 +3,28 @@ title = "Law & Tech News"
 
 [extra]
 page_num = 1
-page_count = 25
+page_count = 26
 prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">497 stories on European law, technology regulation and digital rights, latest from 4 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">502 stories on European law, technology regulation and digital rights, latest from 5 December 2026. Every headline links to the original source.</p>
+
+## 5 December 2026
+
+### [Spain fines Openbank €1.5m for spending categories customers couldn't refuse](https://ppc.land/spain-fines-openbank-eur1-5m-for-spending-categories-customers-couldnt-refuse/)
+
+<span class="news-item__source">ppc.land</span> Spain's AEPD fined Openbank €1.5m for auto-categorising all card payments without a valid legal basis and gave it six months to let EU customers opt out.
 
 ## 4 December 2026
 
 ### [Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/)
 
 <span class="news-item__source">ico.org.uk</span> Reddit dropped its appeal, due for hearing in March 2027, against the ICO's £14.47m UK GDPR penalty over children's data and missing age checks, making the fine final.
+
+### [La ville de Paris saisit la commission européenne pour faire respecter le droit des travailleurs de plateformes numériques (Paris complains to the Commission over France's Platform Work Directive delay)](https://www.humanite.fr/politique/barbara-gomes/la-ville-de-paris-saisit-la-commission-europeenne-pour-faire-respecter-le-droit-des-travailleurs-de-plateformes-numeriques)
+
+<span class="news-item__source">humanite.fr</span> Paris deputy mayor Barbara Gomes filed a complaint with the Commission over France's failure to transpose the Platform Work Directive by the 2 December deadline.
 
 ### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 
@@ -34,11 +44,19 @@ next = "/page/2/"
 
 <span class="news-item__source">ec.europa.eu</span> The Commission preliminarily found Meta failed to assess and mitigate scam ads on Facebook and Instagram, citing weak fake-account detection; fines can reach 6% of turnover.
 
+### [AMLA publishes findings on the Central Contact Point framework](https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en)
+
+<span class="news-item__source">amla.europa.eu</span> AMLA found the central contact point regime for cross-border e-money, payment and crypto firms broadly effective but unevenly applied; findings feed RTS due in 2028.
+
 ## 2 December 2026
 
 ### [To influencere skal fjerne indhold med deres børn (Danish DPA orders two influencers to remove content showing their children)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/dec/to-influencere-skal-fjerne-indhold-med-deres-boern)
 
 <span class="news-item__source">datatilsynet.dk</span> Datatilsynet ordered two influencers to delete posts showing their children, finding no Article 6 GDPR basis; parents' consent was invalid given their own commercial interest.
+
+### [Template for Cross-Regulatory Cooperation Agreements (EDPB final version)](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements_en)
+
+<span class="news-item__source">edpb.europa.eu</span> The EDPB finalised its model for DPA cooperation deals with competition and consumer regulators, dropping the duty for a referring authority to abandon the case.
 
 ### [Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)
 
@@ -47,6 +65,10 @@ next = "/page/2/"
 ### [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank)
 
 <span class="news-item__source">fincen.gov</span> FinCEN proposed a Section 311 rule cutting United Bank Limited's UAE branches off from US correspondent banking, alleging they give Iran dollar access for sanctions evasion.
+
+### [Les ex-dirigeants de Frichti relaxés des faits de travail dissimulé et emploi illégal d'étrangers (Paris court acquits Frichti founders over courier status)](https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html)
+
+<span class="news-item__source">lemonde.fr</span> A Paris criminal court acquitted Frichti's ex-CEO and ex-MD of undeclared work over its self-employed couriers, rejecting €240k fines and suspended terms; the riders plan to appeal.
 
 ### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
 
@@ -79,25 +101,3 @@ next = "/page/2/"
 ### [EU: Act Now on Gig Worker Protections](https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections)
 
 <span class="news-item__source">hrw.org</span> HRW urged EU states to transpose the Platform Work Directive by 2 December; only Italy, Slovakia and Estonia have done so and eight have no draft.
-
-### [Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616)
-
-<span class="news-item__source">ec.europa.eu</span> The Commission made binding Meta's pledge to cut Facebook and Instagram illegal-content reporting from up to 20 clicks to two and fix appeals; Meta has four months to comply. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europeanunion/comments/1y97pxy/meta_agrees_to_cut_eu_contentreporting_process_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/actutech/comments/1y97vm1/meta_sengage_%C3%A0_permettre_la_signalation_de/">[discussion on reddit]</a> <a href="https://news.ycombinator.com/item?id=50702972">[discussion on hn]</a> <a href="https://meta.slashdot.org/story/26/11/30/1748236/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine">[discussion on slashdot]</a></span>
-
-### [Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say](https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/)
-
-<span class="news-item__source">reuters.com</span> The Commission is set to designate AWS and Microsoft Azure as DMA gatekeepers, likely in December, adding new cloud-specific obligations to the existing ones. <span class="news-item__discussions"><a href="https://www.reddit.com/r/technology/comments/1y9nqmm/amazon_microsoft_cloud_units_to_fall_under_new/">[discussion on reddit]</a></span>
-
-### [Alvorlig kritik af Rigspolitiets brug af tredjepartscookies (Danish DPA criticises national police over third-party cookies)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-rigspolitiets-brug-af-tredjepartscookies)
-
-<span class="news-item__source">datatilsynet.dk</span> Datatilsynet found politi.dk shared visitor data with Google via maps, YouTube embeds and reCAPTCHA without informed consent; police have since changed the map and robot check.
-
-### [AI Act Article 5: Prohibited AI practices (nudifier and CSAM bans apply from 2 December 2026)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)
-
-<span class="news-item__source">ai-act-service-desk.ec.europa.eu</span> From 2 December the AI Act bans AI systems that generate non-consensual intimate images or CSAM without reliable safeguards; fines reach €35m or 7% of turnover.
-
-## 29 November 2026
-
-### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
-
-<span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
