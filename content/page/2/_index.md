@@ -9,7 +9,25 @@ prev = "/"
 next = "/page/3/"
 +++
 
+## 1 December 2026
+
+### [Seimas pritarė siūlymams, kaip gerinti darbo platformose sąlygas (Lithuania adopts its Platform Work Directive transposition)](https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296644)
+
+<span class="news-item__source">lrs.lt</span> Lithuania's Seimas adopted Labour Code amendments 93-3-10, basing status on actual control and giving workers algorithm transparency; most rules apply from September 2027, fines from 2028.
+
+### [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro (Italian DPA fines Sicuritalia for tracking guards)](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064)
+
+<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Sicuritalia €2.055m for tracking security guards' location every two minutes for nearly nine years without a union agreement or proper notice.
+
+### [Concerns CSAR - December 2026 (scientists' open letter against Chat Control)](https://csa-scientist-open-letter.org/Dec2026)
+
+<span class="news-item__source">csa-scientist-open-letter.org</span> 629 scientists from 34 countries urged the Council and Parliament to reject private-message scanning before the 8 December trilogue, warning detection is unreliable and can frame users. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50727885">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50745313">[discussion on hn]</a></span>
+
 ## 30 November 2026
+
+### [EU: Act Now on Gig Worker Protections](https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections)
+
+<span class="news-item__source">hrw.org</span> HRW urged EU states to transpose the Platform Work Directive by 2 December; only Italy, Slovakia and Estonia have done so and eight have no draft.
 
 ### [Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616)
 
@@ -80,21 +98,3 @@ next = "/page/3/"
 ### [Deutschland verfehlt EU-Frist für besseren Schutz von Lieferfahrern (Germany to miss Platform Work Directive deadline)](https://www.tagesschau.de/investigativ/rbb/lieferdienste-subunternehmer-100.html)
 
 <span class="news-item__source">tagesschau.de</span> Germany's labour ministry confirmed it has no draft bill yet to transpose the Platform Work Directive, so it will miss the 2 December deadline; the Commission may open infringement proceedings.
-
-## 25 November 2026
-
-### [Press Release: AMLA consults on methodology for setting AML/CFT fines](https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA opened a consultation on common guidelines for the base amount of AML/CFT fines, as average fines range from €15,000 to €10m across member states; hearing on 12 January 2027.
-
-### [How the European Commission ensures transparency and accountability in the adoption of harmonised standards related to artificial intelligence in the context of the AI Act (Ombudsman decision)](https://www.ombudsman.europa.eu/en/case/en/69839)
-
-<span class="news-item__source">ombudsman.europa.eu</span> The Ombudsman found no maladministration in the Commission's oversight of AI Act harmonised standards, but issued suggestions to make private standard-setting more transparent.
-
-### [Home Office reprimanded after personal information failings at UK border](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/home-office-reprimanded-after-personal-information-failings-at-uk-border/)
-
-<span class="news-item__source">ico.org.uk</span> The ICO reprimanded the Home Office for launching its Helios border system with no way to fix inaccurate records; about 5,000 wrong entries were later removed.
-
-### [Compte rendu du Conseil des ministres du 25 novembre 2026 (France tables EU-law adaptation bill covering AI Act, EMFA and EHDS)](https://www.elysee.fr/emmanuel-macron/2026/11/25/compte-rendu-du-conseil-des-ministres-du-25-novembre-2026)
-
-<span class="news-item__source">elysee.fr</span> France's cabinet adopted a bill aligning national law with 54 EU texts, including AI Act delegated acts, ARCOM enforcement of the Media Freedom Act and European Health Data Space governance.

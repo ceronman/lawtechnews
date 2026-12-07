@@ -8,7 +8,19 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">502 stories on European law, technology regulation and digital rights, latest from 5 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">506 stories on European law, technology regulation and digital rights, latest from 7 December 2026. Every headline links to the original source.</p>
+
+## 7 December 2026
+
+### [AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt (Dutch DPA's 7th AI & Algorithms risk report)](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt)
+
+<span class="news-item__source">autoriteitpersoonsgegevens.nl</span> The Dutch DPA's 7th AI risk report puts 5 of its 10 AI-impact gauges at dark red and urges the cabinet to launch a national AI-literacy and resilience programme.
+
+## 6 December 2026
+
+### [UK business secretary rejects calls for new law to regulate AI](https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai)
+
+<span class="news-item__source">theguardian.com</span> Jonathan Reynolds ruled out a UK AI law, saying statutory regulation could cost Britain early access to US frontier models through its AI Security Institute. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50783603">[discussion on hn]</a> <a href="https://www.reddit.com/r/unitedkingdom/comments/1ye8g40/uk_business_secretary_rejects_calls_for_new_law/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/LabourUK/comments/1ye8mez/uk_business_secretary_rejects_calls_for_new_law/">[discussion on reddit]</a></span>
 
 ## 5 December 2026
 
@@ -25,6 +37,10 @@ next = "/page/2/"
 ### [La ville de Paris saisit la commission européenne pour faire respecter le droit des travailleurs de plateformes numériques (Paris complains to the Commission over France's Platform Work Directive delay)](https://www.humanite.fr/politique/barbara-gomes/la-ville-de-paris-saisit-la-commission-europeenne-pour-faire-respecter-le-droit-des-travailleurs-de-plateformes-numeriques)
 
 <span class="news-item__source">humanite.fr</span> Paris deputy mayor Barbara Gomes filed a complaint with the Commission over France's failure to transpose the Platform Work Directive by the 2 December deadline.
+
+### [Kids Act negotiations: Ireland wants to introduce a curfew online](https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/)
+
+<span class="news-item__source">netzpolitik.org</span> Ireland's Council draft of the EU Kids Act adds a 10pm–8am social media curfew for unverified minors and bars AI companions from fostering emotional dependence.
 
 ### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
 
@@ -78,26 +94,10 @@ next = "/page/2/"
 
 <span class="news-item__source">techpolicy.press</span> Belgium, France, Germany, the Netherlands and Spain sought a joint EU stance on smart glasses, as the Council's data omnibus text drops the unconditional right to object to AI training. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50763746">[discussion on hn]</a></span>
 
+### [Chat scanning: EU Council presidency wants to expand mass surveillance](https://www.heise.de/en/news/Chat-scanning-EU-Council-presidency-wants-to-expand-mass-surveillance-11546886.html)
+
+<span class="news-item__source">heise.de</span> A leaked presidency note would make 'voluntary' chat scanning permanent and add detection orders for private content, ahead of the 8 December CSA Regulation trilogue. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50743558">[discussion on hn]</a> <a href="https://www.reddit.com/r/xprivo/comments/1ybb96z/leaked_eu_governments_chat_control_paper_today_eu/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/privacy/comments/1yb4phn/chat_control_they_discussed_it_today_and_next/">[discussion on reddit]</a></span>
+
 ### [23 member states fail to deliver platform work directive](https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive)
 
 <span class="news-item__source">etuc.org</span> ETUC's observatory found only Slovakia, Italy, Estonia and Lithuania transposed the Platform Work Directive by the 2 December deadline; 23 member states missed it.
-
-## 1 December 2026
-
-### [Seimas pritarė siūlymams, kaip gerinti darbo platformose sąlygas (Lithuania adopts its Platform Work Directive transposition)](https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296644)
-
-<span class="news-item__source">lrs.lt</span> Lithuania's Seimas adopted Labour Code amendments 93-3-10, basing status on actual control and giving workers algorithm transparency; most rules apply from September 2027, fines from 2028.
-
-### [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro (Italian DPA fines Sicuritalia for tracking guards)](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064)
-
-<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Sicuritalia €2.055m for tracking security guards' location every two minutes for nearly nine years without a union agreement or proper notice.
-
-### [Concerns CSAR - December 2026 (scientists' open letter against Chat Control)](https://csa-scientist-open-letter.org/Dec2026)
-
-<span class="news-item__source">csa-scientist-open-letter.org</span> 629 scientists from 34 countries urged the Council and Parliament to reject private-message scanning before the 8 December trilogue, warning detection is unreliable and can frame users. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50727885">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50745313">[discussion on hn]</a></span>
-
-## 30 November 2026
-
-### [EU: Act Now on Gig Worker Protections](https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections)
-
-<span class="news-item__source">hrw.org</span> HRW urged EU states to transpose the Platform Work Directive by 2 December; only Italy, Slovakia and Estonia have done so and eight have no draft.
