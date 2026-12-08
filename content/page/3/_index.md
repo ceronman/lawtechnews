@@ -9,6 +9,28 @@ prev = "/page/2/"
 next = "/page/4/"
 +++
 
+## 26 November 2026
+
+### [Sněmovní tisk 301/4 — amendments to the Czech Platform Work Act (bill clears second reading)](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=4)
+
+<span class="news-item__source">psp.cz</span> Czech MPs completed the second reading of the platform work bill, filing amendments on turnover-based fines and joint liability; the third reading can start 4 December.
+
+### [Press Release: AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements](https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en)
+
+<span class="news-item__source">amla.europa.eu</span> AMLA opened consultation until 26 February 2027 on guidelines for AML outsourcing and CDD reliance, stressing obliged entities stay liable; hearing 10 February.
+
+### [Meta moet stoppen met verkoop van camerabril, bepleiten organisaties bij de rechter (Dutch groups ask court to ban Meta camera glasses)](https://www.trouw.nl/binnenland/meta-moet-stoppen-met-verkoop-van-camerabril-bepleiten-organisaties-bij-de-rechter~bd78e210/)
+
+<span class="news-item__source">trouw.nl</span> Consumentenbond, Offlimits and The Firewall asked the Amsterdam court to ban or force changes to Meta's camera glasses over covert filming and AI training; ruling by 24 December. <span class="news-item__discussions"><a href="https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html">[discussion on tweakers]</a></span>
+
+### [ICO and DCMS announce launch of independent review into regulator's culture, accountability and governance following former Commissioner resignation](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/ico-and-dcms-announce-launch-of-independent-review-following-former-commissioner-resignation/)
+
+<span class="news-item__source">ico.org.uk</span> DCMS appointed Karon Monaghan KC to review the ICO's culture and governance after John Edwards resigned over misconduct findings; she reports in Q1 2027.
+
+### [Deutschland verfehlt EU-Frist für besseren Schutz von Lieferfahrern (Germany to miss Platform Work Directive deadline)](https://www.tagesschau.de/investigativ/rbb/lieferdienste-subunternehmer-100.html)
+
+<span class="news-item__source">tagesschau.de</span> Germany's labour ministry confirmed it has no draft bill yet to transpose the Platform Work Directive, so it will miss the 2 December deadline; the Commission may open infringement proceedings.
+
 ## 25 November 2026
 
 ### [Press Release: AMLA consults on methodology for setting AML/CFT fines](https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en)
@@ -78,25 +100,3 @@ next = "/page/4/"
 ### [ΥΠΕΚΑ: Ανθρώπινη εποπτεία στους αλγορίθμους και Μητρώο Απασχόλησης σε πλατφόρμες φέρνει το νέο νομοσχέδιο (Greece tables Platform Work Directive bill in Parliament)](https://ypergasias.gov.gr/ypeka-anthropini-epopteia-stous-algorithmous-kai-mitroo-apascholisis-se-platformes-fernei-to-neo-nomoschedio/)
 
 <span class="news-item__source">ypergasias.gov.gr</span> Greece tabled its Platform Work Directive bill in Parliament, mandating human oversight of algorithmic decisions and a register of platform workers linked to migration records.
-
-### [Effort to regulate 'killer robots' delayed to 2028](https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/)
-
-<span class="news-item__source">politico.eu</span> UN weapons-convention talks ended without a negotiating mandate; states agreed only to elaborate an instrument on autonomous weapons by 2028, with no commitment to a binding treaty. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50592134">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y22uqe/un_effort_to_regulate_killer_robots_delayed_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y2amj7/effort_to_regulate_killer_robots_delayed_to_2028/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y1xhan/nations_at_un_talks_on_ai_killer_robots_agree_to/">[discussion on reddit]</a></span>
-
-## 20 November 2026
-
-### [State Street Bank International GmbH: Bafin orders comprehensive remediation of shortcomings](https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_11_20_state_street_bank_international_gmbh_en.html)
-
-<span class="news-item__source">bafin.de</span> BaFin ordered State Street Bank International to submit and carry out a remediation plan for serious, recurring AML failures in risk analysis, transaction monitoring and due diligence.
-
-### [Skipton International Limited and Mrs Sonia Zoe Dean (GFSC public statement)](https://www.gfsc.gg/news/skipton-international-limited-and-mrs-sonia-zoe-dean)
-
-<span class="news-item__source">gfsc.gg</span> Guernsey's regulator fined Skipton International £1.96m for AML and governance failings from 2018 to 2023; a senior officer was fined £28,000 and barred for 21 months.
-
-### [La factura de los falsos autónomos: Uber Eats pagará 24,7 millones a la Seguridad Social por emplear a 4.200](https://www.eleconomista.es/retail-consumo/noticias/14029547/11/26/la-factura-de-los-falsos-autonomos-uber-eats-pagara-247-millones-a-la-seguridad-social-por-emplear-a-4200.html)
-
-<span class="news-item__source">eleconomista.es</span> Spain's labour inspectorate found about 4,200 Uber Eats riders were bogus self-employed; Uber will pay €24.7m in unpaid contributions as it moves them onto payroll.
-
-### [How Russian money launderers and Italian mobsters put Revolut in the regulatory crosshairs](https://www.ft.com/content/221a6fc4-01ac-48fd-95e8-1efb094c3e8d)
-
-<span class="news-item__source">ft.com</span> Swedish police reviewing €259m of suspected Russia-linked laundering found Revolut the most common channel, with funds mostly sent to Lithuania and Ireland. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573519">[discussion on hn]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y13qxe/swedish_police_flag_revolut_as_key_channel_for/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/RussiaUkraineBriefing/comments/1y1pxyj/swedish_police_say_money_from_russia_is_being/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/CollapseOfRussia/comments/1y18m48/sweden_suspects_that_russians_are_using/">[discussion on reddit]</a></span>

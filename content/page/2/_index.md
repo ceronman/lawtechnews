@@ -9,6 +9,24 @@ prev = "/"
 next = "/page/3/"
 +++
 
+## 2 December 2026
+
+### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
+
+<span class="news-item__source">bundesregierung.de</span> Germany's cabinet approved key points to centralise business data-protection supervision at the BfDI, stripping 16 state DPAs of most private-sector oversight; law due by end of 2027.
+
+### [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/)
+
+<span class="news-item__source">techpolicy.press</span> Belgium, France, Germany, the Netherlands and Spain sought a joint EU stance on smart glasses, as the Council's data omnibus text drops the unconditional right to object to AI training. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50763746">[discussion on hn]</a></span>
+
+### [Chat scanning: EU Council presidency wants to expand mass surveillance](https://www.heise.de/en/news/Chat-scanning-EU-Council-presidency-wants-to-expand-mass-surveillance-11546886.html)
+
+<span class="news-item__source">heise.de</span> A leaked presidency note would make 'voluntary' chat scanning permanent and add detection orders for private content, ahead of the 8 December CSA Regulation trilogue. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50743558">[discussion on hn]</a> <a href="https://www.reddit.com/r/xprivo/comments/1ybb96z/leaked_eu_governments_chat_control_paper_today_eu/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/privacy/comments/1yb4phn/chat_control_they_discussed_it_today_and_next/">[discussion on reddit]</a></span>
+
+### [23 member states fail to deliver platform work directive](https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive)
+
+<span class="news-item__source">etuc.org</span> ETUC's observatory found only Slovakia, Italy, Estonia and Lithuania transposed the Platform Work Directive by the 2 December deadline; 23 member states missed it.
+
 ## 1 December 2026
 
 ### [Seimas pritarė siūlymams, kaip gerinti darbo platformose sąlygas (Lithuania adopts its Platform Work Directive transposition)](https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296644)
@@ -57,6 +75,10 @@ next = "/page/3/"
 
 <span class="news-item__source">reuters.com</span> Entain's Australian arm agreed a preliminary A$185m civil penalty with AUSTRAC for AML/CTF Act breaches from 2018 to 2024; the Federal Court must still approve it.
 
+### [Ordonanță de urgență privind munca pe platforme digitale (Romania publishes its Platform Work Directive transposition draft)](https://mmuncii.gov.ro/ordonanta-de-urgenta-privind-munca-pe-platforme-digitale/)
+
+<span class="news-item__source">mmuncii.gov.ro</span> Romania's labour ministry tabled an emergency ordinance covering platforms and their intermediaries, with fines up to 200,000 lei; comments closed 4 December.
+
 ### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
 
 <span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
@@ -78,23 +100,3 @@ next = "/page/3/"
 ### [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594)
 
 <span class="news-item__source">ec.europa.eu</span> The CPC Network accepted Temu's commitments to stop fake discounts, fake reviews, pressure selling and forced gamification, after action led by Belgium, Germany and Ireland.
-
-### [Sněmovní tisk 301/4 — amendments to the Czech Platform Work Act (bill clears second reading)](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=301&ct1=4)
-
-<span class="news-item__source">psp.cz</span> Czech MPs completed the second reading of the platform work bill, filing amendments on turnover-based fines and joint liability; the third reading can start 4 December.
-
-### [Press Release: AMLA consults on draft Guidelines for reliance, outsourcing, and third-party arrangements](https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA opened consultation until 26 February 2027 on guidelines for AML outsourcing and CDD reliance, stressing obliged entities stay liable; hearing 10 February.
-
-### [Meta moet stoppen met verkoop van camerabril, bepleiten organisaties bij de rechter (Dutch groups ask court to ban Meta camera glasses)](https://www.trouw.nl/binnenland/meta-moet-stoppen-met-verkoop-van-camerabril-bepleiten-organisaties-bij-de-rechter~bd78e210/)
-
-<span class="news-item__source">trouw.nl</span> Consumentenbond, Offlimits and The Firewall asked the Amsterdam court to ban or force changes to Meta's camera glasses over covert filming and AI training; ruling by 24 December. <span class="news-item__discussions"><a href="https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html">[discussion on tweakers]</a></span>
-
-### [ICO and DCMS announce launch of independent review into regulator's culture, accountability and governance following former Commissioner resignation](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/ico-and-dcms-announce-launch-of-independent-review-following-former-commissioner-resignation/)
-
-<span class="news-item__source">ico.org.uk</span> DCMS appointed Karon Monaghan KC to review the ICO's culture and governance after John Edwards resigned over misconduct findings; she reports in Q1 2027.
-
-### [Deutschland verfehlt EU-Frist für besseren Schutz von Lieferfahrern (Germany to miss Platform Work Directive deadline)](https://www.tagesschau.de/investigativ/rbb/lieferdienste-subunternehmer-100.html)
-
-<span class="news-item__source">tagesschau.de</span> Germany's labour ministry confirmed it has no draft bill yet to transpose the Platform Work Directive, so it will miss the 2 December deadline; the Commission may open infringement proceedings.

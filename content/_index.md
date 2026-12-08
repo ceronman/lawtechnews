@@ -8,9 +8,27 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">506 stories on European law, technology regulation and digital rights, latest from 7 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">511 stories on European law, technology regulation and digital rights, latest from 8 December 2026. Every headline links to the original source.</p>
+
+## 8 December 2026
+
+### [Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content](https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content)
+
+<span class="news-item__source">gov.uk</span> The UK opened a consultation, closing 26 January, on bringing standalone AI chatbots under the Online Safety Act, exposing them to Ofcom fines of up to 10% of revenue.
+
+### [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission named AWS and Azure the DMA's first cloud gatekeepers, citing lock-in from proprietary features; both have six months to comply.
 
 ## 7 December 2026
+
+### [Organisaties willen dat Microsoft stopt met opslag gegevens van Palestijnen in Nederlandse datacentra (rights groups ask Dutch DPA to act against Microsoft)](https://rightsforum.org/organisaties-willen-dat-microsoft-stopt-met-opslag-gegevens-van-palestijnen-in-nederlandse-datacentra/)
+
+<span class="news-item__source">rightsforum.org</span> Ekō and The Rights Forum asked the Dutch DPA to stop Microsoft storing data from Israel's Al Munasseq permit app for Palestinians in its Dutch data centres. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50795801">[discussion on hn]</a> <a href="https://www.reddit.com/r/NederLinks/comments/1yf0f7p/organisaties_willen_dat_microsoft_stopt_met/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/IsraelCrimes/comments/1yfs2ax/the_organisations_ek%C5%8D_and_the_rights_forum_have/">[discussion on reddit]</a></span>
+
+### [Childhood first: Government raises social media age to 16 from May 2027](https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027)
+
+<span class="news-item__source">gov.uk</span> Regulations laid in Parliament require platforms with infinite feeds or engagement features to use highly effective age checks to bar under-16s from 26 May 2027. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50805991">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50803115">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1yfkfvs/uk_social_media_ban_for_under16s_to_start_on_may/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/ukpolitics/comments/1yfgpy4/uk_social_media_ban_for_under16s_to_start_on_26/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/ukpolitics/comments/1yftxxf/childhood_first_government_raises_social_media/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AskUK/comments/1yfk9em/will_you_stay_on_reddit_when_social_media_ban/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/northernireland/comments/1yfrz8o/social_media_to_be_banned_for_under16s_from_may/">[discussion on reddit]</a></span>
 
 ### [AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt (Dutch DPA's 7th AI & Algorithms risk report)](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt)
 
@@ -85,19 +103,3 @@ next = "/page/2/"
 ### [Les ex-dirigeants de Frichti relaxés des faits de travail dissimulé et emploi illégal d'étrangers (Paris court acquits Frichti founders over courier status)](https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html)
 
 <span class="news-item__source">lemonde.fr</span> A Paris criminal court acquitted Frichti's ex-CEO and ex-MD of undeclared work over its self-employed couriers, rejecting €240k fines and suspended terms; the riders plan to appeal.
-
-### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
-
-<span class="news-item__source">bundesregierung.de</span> Germany's cabinet approved key points to centralise business data-protection supervision at the BfDI, stripping 16 state DPAs of most private-sector oversight; law due by end of 2027.
-
-### [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/)
-
-<span class="news-item__source">techpolicy.press</span> Belgium, France, Germany, the Netherlands and Spain sought a joint EU stance on smart glasses, as the Council's data omnibus text drops the unconditional right to object to AI training. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50763746">[discussion on hn]</a></span>
-
-### [Chat scanning: EU Council presidency wants to expand mass surveillance](https://www.heise.de/en/news/Chat-scanning-EU-Council-presidency-wants-to-expand-mass-surveillance-11546886.html)
-
-<span class="news-item__source">heise.de</span> A leaked presidency note would make 'voluntary' chat scanning permanent and add detection orders for private content, ahead of the 8 December CSA Regulation trilogue. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50743558">[discussion on hn]</a> <a href="https://www.reddit.com/r/xprivo/comments/1ybb96z/leaked_eu_governments_chat_control_paper_today_eu/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/privacy/comments/1yb4phn/chat_control_they_discussed_it_today_and_next/">[discussion on reddit]</a></span>
-
-### [23 member states fail to deliver platform work directive](https://www.etuc.org/en/pressrelease/23-member-states-fail-deliver-platform-work-directive)
-
-<span class="news-item__source">etuc.org</span> ETUC's observatory found only Slovakia, Italy, Estonia and Lithuania transposed the Platform Work Directive by the 2 December deadline; 23 member states missed it.
