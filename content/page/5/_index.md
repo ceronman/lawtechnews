@@ -9,7 +9,25 @@ prev = "/page/4/"
 next = "/page/6/"
 +++
 
+## 18 November 2026
+
+### [Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d'euros](https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros)
+
+<span class="news-item__source">cnil.fr</span> The CNIL fined Macif Vie €5m for storing 1.8m customer passwords in plain text, sharing database logins among staff and keeping contact-form data for over 10 years. <span class="news-item__discussions"><a href="https://www.reddit.com/r/france/comments/1xzertf/la_cnil_inflige_5_millions_deuros_damende_%C3%A0_la/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europe/comments/1xz9ebz/cnil_fines_unnamed_life_insurer_5m_over_18m/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Numerama/comments/1xzfl7h/la_cnil_cache_le_nom_dune_entreprise_qui_stockait/">[discussion on reddit]</a> <a href="https://linuxfr.org/users/tkr/liens/conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-sanction-de-5-millions-d-euros">[discussion on linuxfr]</a></span>
+
 ## 17 November 2026
+
+### [Processing of personal data by Europol: the Court of Justice confirms that the EDPS action against the amendment of the Europol regulation is inadmissible](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260165en.pdf)
+
+<span class="news-item__source">curia.europa.eu</span> The Court of Justice upheld the dismissal of the EDPS's challenge to rules letting Europol keep uncategorised personal data, finding the EDPS lacked standing.
+
+### [Open Letter: EDRi warns of EU's undemocratic attempt to introduce surveillance in satellite-based communications](https://edri.org/our-work/open-letter-edri-warns-of-eus-undemocratic-attempt-to-introduce-surveillance-in-satellite-based-communications/)
+
+<span class="news-item__source">edri.org</span> EDRi urged MEPs and the Council to drop powers letting the Commission impose data retention on satellite operators via comitology in the Digital Networks Act.
+
+### [Irish regulator stops X training AI with data gathered by agents](https://www.politico.eu/article/x-stops-training-ai-with-agents-data-after-ireland-intervened/)
+
+<span class="news-item__source">politico.eu</span> Ireland's DPC got X to suspend training AI on third-party personal data its Grok agent began collecting in late October, a first GDPR test case for AI-agent data.
 
 ### [Inside Deutsche Bank: Risky Business](https://www.inside-db.com/)
 
@@ -82,21 +100,3 @@ next = "/page/6/"
 ### [Microsoft outage renews European calls to detox from US tech](https://www.politico.eu/article/microsoft-outage-renews-european-calls-to-detox-from-us-tech/)
 
 <span class="news-item__source">politico.eu</span> A near-24-hour Microsoft 365 outage in 74 countries led MEPs, Macron and SME groups to demand EU digital sovereignty and procurement favouring European tech. <span class="news-item__discussions"><a href="https://www.reddit.com/r/EUnews/comments/1xvkr0e/microsoft_outage_renews_european_calls_to_detox/">[discussion on reddit]</a></span>
-
-### [EDPS supports EU KIDS Act aims and calls for safety by design for all users](https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users_en)
-
-<span class="news-item__source">edps.europa.eu</span> The EDPS backed the KIDS Act but said age checks should apply only once privacy-preserving tools exist EU-wide, and urged one GDPR age of digital consent.
-
-### [EDPB supports use of other models of contractual clauses for onward transfers of personal data](https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en)
-
-<span class="news-item__source">edpb.europa.eu</span> The EDPB backed Commission FAQs letting Council of Europe and Ibero-American model clauses be used for onward transfers of data received under the EU SCCs.
-
-## 12 November 2026
-
-### [UK health sector warned to tackle medical record snooping](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/uk-health-sector-warned-to-tackle-medical-record-snooping/)
-
-<span class="news-item__source">ico.org.uk</span> The ICO asked 200+ UK health chiefs to personally confirm safeguards against staff snooping in medical records after 300+ unauthorised-access reports this year. <span class="news-item__discussions"><a href="https://www.reddit.com/r/pwnhub/comments/1xvjb8g/uk_privacy_watchdog_demands_action_after_300/">[discussion on reddit]</a> <a href="https://forums.theregister.com/forum/all/2026/11/13/202613/">[discussion on the register forums]</a></span>
-
-### [Opinion of Advocate General Kokott in Case C-826/24 P Commission v Google and Alphabet (Google AdSense)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260164en.pdf)
-
-<span class="news-item__source">curia.europa.eu</span> AG Kokott advised the CJEU to set aside the General Court ruling that annulled Google's €1.49bn AdSense fine and send the case back for a fresh assessment. <span class="news-item__discussions"><a href="https://www.reddit.com/r/actutech/comments/1xu9uwz/un_conseiller_de_la_cour_de_justice_de_lue/">[discussion on reddit]</a></span>

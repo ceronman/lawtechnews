@@ -8,7 +8,13 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">511 stories on European law, technology regulation and digital rights, latest from 8 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">515 stories on European law, technology regulation and digital rights, latest from 9 December 2026. Every headline links to the original source.</p>
+
+## 9 December 2026
+
+### [Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law](https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/)
+
+<span class="news-item__source">patrick-breyer.de</span> The CSA Regulation trilogue ended without a deal as governments insisted on permanent 'voluntary' chat scanning; agreed anti-grooming and EU Centre measures now stall until 2027. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50818305">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50820365">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1yglc9e/chat_control_20_talks_end_without_deal_eu_member/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/StopChatControlEU/comments/1ygc36f/a_small_victory/">[discussion on reddit]</a></span>
 
 ## 8 December 2026
 
@@ -16,9 +22,17 @@ next = "/page/2/"
 
 <span class="news-item__source">gov.uk</span> The UK opened a consultation, closing 26 January, on bringing standalone AI chatbots under the Online Safety Act, exposing them to Ofcom fines of up to 10% of revenue.
 
+### [EU plans carve-outs on AI monitoring of workers' 'brain data'](https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/)
+
+<span class="news-item__source">politico.eu</span> Drafts of the Commission's Quality Jobs Act, due 15 December, let employers use brain-scanning devices to detect fatigue but bar AI from assessing workers' cognition or productivity. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50805934">[discussion on hn]</a></span>
+
 ### [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704)
 
 <span class="news-item__source">ec.europa.eu</span> The Commission named AWS and Azure the DMA's first cloud gatekeepers, citing lock-in from proprietary features; both have six months to comply.
+
+### [AfD branch loses appeal over drag queen photo fed into AI for election ad (OLG Karlsruhe, 14 U 110/26)](https://ppc.land/afd-branch-loses-appeal-over-drag-queen-photo-fed-into-ai-for-election-ad/)
+
+<span class="news-item__source">ppc.land</span> Karlsruhe's appeal court held that uploading a person's photo to a third-party AI tool is a GDPR transfer needing a legal basis, finally barring AfD Freiburg from using a drag performer's image.
 
 ## 7 December 2026
 
@@ -47,6 +61,10 @@ next = "/page/2/"
 <span class="news-item__source">ppc.land</span> Spain's AEPD fined Openbank €1.5m for auto-categorising all card payments without a valid legal basis and gave it six months to let EU customers opt out.
 
 ## 4 December 2026
+
+### [Νόμος 5364/2026: Κανόνες στη χρήση της τεχνητής νοημοσύνης στην αγορά εργασίας (Greece publishes its Platform Work Directive transposition law)](https://www.kodiko.gr/nomothesia/document/1369764/nomos-5364-2026)
+
+<span class="news-item__source">kodiko.gr</span> Greece's platform work law took effect, presuming employment when 4 of 7 control criteria are met and requiring a human to decide any account suspension; labour fines await a ministerial decision.
 
 ### [Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/)
 
@@ -87,19 +105,3 @@ next = "/page/2/"
 ### [To influencere skal fjerne indhold med deres børn (Danish DPA orders two influencers to remove content showing their children)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/dec/to-influencere-skal-fjerne-indhold-med-deres-boern)
 
 <span class="news-item__source">datatilsynet.dk</span> Datatilsynet ordered two influencers to delete posts showing their children, finding no Article 6 GDPR basis; parents' consent was invalid given their own commercial interest.
-
-### [Template for Cross-Regulatory Cooperation Agreements (EDPB final version)](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements_en)
-
-<span class="news-item__source">edpb.europa.eu</span> The EDPB finalised its model for DPA cooperation deals with competition and consumer regulators, dropping the duty for a referring authority to abandon the case.
-
-### [Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA published final guidelines on business-wide ML/TF risk assessment and ongoing monitoring; they apply from 1 January 2028 and replace the EBA's equivalent guidelines.
-
-### [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank)
-
-<span class="news-item__source">fincen.gov</span> FinCEN proposed a Section 311 rule cutting United Bank Limited's UAE branches off from US correspondent banking, alleging they give Iran dollar access for sanctions evasion.
-
-### [Les ex-dirigeants de Frichti relaxés des faits de travail dissimulé et emploi illégal d'étrangers (Paris court acquits Frichti founders over courier status)](https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html)
-
-<span class="news-item__source">lemonde.fr</span> A Paris criminal court acquitted Frichti's ex-CEO and ex-MD of undeclared work over its self-employed couriers, rejecting €240k fines and suspended terms; the riders plan to appeal.

@@ -11,6 +11,22 @@ next = "/page/3/"
 
 ## 2 December 2026
 
+### [Template for Cross-Regulatory Cooperation Agreements (EDPB final version)](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements_en)
+
+<span class="news-item__source">edpb.europa.eu</span> The EDPB finalised its model for DPA cooperation deals with competition and consumer regulators, dropping the duty for a referring authority to abandon the case.
+
+### [Press Release: AMLA publishes guidelines for assessing and monitoring money laundering risks](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)
+
+<span class="news-item__source">amla.europa.eu</span> AMLA published final guidelines on business-wide ML/TF risk assessment and ongoing monitoring; they apply from 1 January 2028 and replace the EBA's equivalent guidelines.
+
+### [Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank)
+
+<span class="news-item__source">fincen.gov</span> FinCEN proposed a Section 311 rule cutting United Bank Limited's UAE branches off from US correspondent banking, alleging they give Iran dollar access for sanctions evasion.
+
+### [Les ex-dirigeants de Frichti relaxés des faits de travail dissimulé et emploi illégal d'étrangers (Paris court acquits Frichti founders over courier status)](https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html)
+
+<span class="news-item__source">lemonde.fr</span> A Paris criminal court acquitted Frichti's ex-CEO and ex-MD of undeclared work over its self-employed couriers, rejecting €240k fines and suspended terms; the riders plan to appeal.
+
 ### [Key points for the reform of data protection supervision (German cabinet)](https://www.bundesregierung.de/breg-de/aktuelles/reform-der-datenschutzaufsicht-2463366)
 
 <span class="news-item__source">bundesregierung.de</span> Germany's cabinet approved key points to centralise business data-protection supervision at the BfDI, stripping 16 state DPAs of most private-sector oversight; law due by end of 2027.
@@ -82,21 +98,3 @@ next = "/page/3/"
 ### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
 
 <span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
-
-### [Japan to Revise AI Law to Introduce Penalties](https://www.nippon.com/en/articles/-/58131)
-
-<span class="news-item__source">nippon.com</span> Japan's AI strategy panel outlined amendments to its 2025 AI law adding penalties and obliging advanced AI providers to guard against cyberattacks; a bill will go to the Diet. <span class="news-item__discussions"><a href="https://www.reddit.com/r/japannews/comments/1y5y1qh/japanese_government_planning_ai_bill_which_would/">[discussion on reddit]</a></span>
-
-### [Digital Platform Workers Compensation Bill gazetted (Hong Kong)](https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm)
-
-<span class="news-item__source">info.gov.hk</span> Hong Kong gazetted a bill making delivery platforms pay statutory work-injury compensation to riders and buy compulsory insurance; first LegCo reading is on 9 December.
-
-### [Better fare transparency, support for ComfortDelGro's taxi, private-hire drivers from Dec 1 (Singapore's first platform-worker collective agreements)](https://www.channelnewsasia.com/singapore/taxi-private-hire-drivers-fares-comfortdelgro-zig-6587181)
-
-<span class="news-item__source">channelnewsasia.com</span> ComfortDelGro's Zig signed Singapore's first Platform Workers Act collective agreements, covering 15,000 drivers with itemised pay, suspension appeals and data sharing.
-
-## 26 November 2026
-
-### [Temu commits to complying with EU consumer protection rules following action by national authorities](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594)
-
-<span class="news-item__source">ec.europa.eu</span> The CPC Network accepted Temu's commitments to stop fake discounts, fake reviews, pressure selling and forced gamification, after action led by Belgium, Germany and Ireland.

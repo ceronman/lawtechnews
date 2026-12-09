@@ -9,7 +9,27 @@ prev = "/page/3/"
 next = "/page/5/"
 +++
 
+## 23 November 2026
+
+### [Europe Rallies for a Free and Competitive Web on iOS](https://open-web-advocacy.org/blog/europe-rallies-for-a-free-and-competitive-web-on-ios/)
+
+<span class="news-item__source">open-web-advocacy.org</span> Groups representing 45,000–55,000 EU businesses, including Mozilla and Shopify, urged von der Leyen to open DMA proceedings over Apple's barriers to rival iOS browser engines. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50611637">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50610250">[discussion on hn]</a></span>
+
+### [Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
+
+<span class="news-item__source">oag.state.va.us</span> Virginia and Oregon sued SpaceX, owner of X and xAI, alleging Grok's "spicy mode" produced CSAM and non-consensual nude images while the firm falsely touted its safety. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50670855">[discussion on hn]</a> <a href="https://www.reddit.com/r/law/comments/1y4h1ws/virginia_oregon_sue_spacex_over_groks_nude_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Virginia/comments/1y4cp77/states_sue_musk_companies_over_flood_of/">[discussion on reddit]</a></span>
+
+## 22 November 2026
+
+### [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
+
+<span class="news-item__source">openrouter.ai</span> OpenRouter off-boarded three inference providers and pulled 125 endpoints from zero-data-retention status after researchers found prompts sent to MiniMax were read by a third party. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50595554">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50585962">[discussion on hn]</a> <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y1we95/openrouter_requests_to_minimax_models_may_have/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y1wfrh/researcher_plants_2m_canaries_into_the_ai_supply/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/privacy/comments/1y1v59b/researcher_plants_2m_canaries_into_the_ai_supply/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/netsec/comments/1y263x5/researchers_planted_secrets_in_2_million_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/openrouter/comments/1y1xhf1/multiple_llm_providers_compromised/">[discussion on reddit]</a></span>
+
 ## 21 November 2026
+
+### [ΥΠΕΚΑ: Ανθρώπινη εποπτεία στους αλγορίθμους και Μητρώο Απασχόλησης σε πλατφόρμες φέρνει το νέο νομοσχέδιο (Greece tables Platform Work Directive bill in Parliament)](https://ypergasias.gov.gr/ypeka-anthropini-epopteia-stous-algorithmous-kai-mitroo-apascholisis-se-platformes-fernei-to-neo-nomoschedio/)
+
+<span class="news-item__source">ypergasias.gov.gr</span> Greece tabled its Platform Work Directive bill in Parliament, mandating human oversight of algorithmic decisions and a register of platform workers linked to migration records.
 
 ### [Effort to regulate 'killer robots' delayed to 2028](https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/)
 
@@ -80,21 +100,3 @@ next = "/page/5/"
 ### [FI ger Northmill Bank en anmärkning och en sanktionsavgift (Sweden fines Northmill Bank for AML breaches)](https://www.fi.se/sv/publicerat/sanktioner/finansiella-foretag/2026/fi-ger-northmill-bank-en-anmarkning-och-en-sanktionsavgift/)
 
 <span class="news-item__source">fi.se</span> Sweden's FI fined Northmill Bank SEK 20m for AML breaches in risk assessments, customer due diligence and monitoring of third-party deposits during 2023.
-
-### [Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d'euros](https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros)
-
-<span class="news-item__source">cnil.fr</span> The CNIL fined Macif Vie €5m for storing 1.8m customer passwords in plain text, sharing database logins among staff and keeping contact-form data for over 10 years. <span class="news-item__discussions"><a href="https://www.reddit.com/r/france/comments/1xzertf/la_cnil_inflige_5_millions_deuros_damende_%C3%A0_la/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europe/comments/1xz9ebz/cnil_fines_unnamed_life_insurer_5m_over_18m/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Numerama/comments/1xzfl7h/la_cnil_cache_le_nom_dune_entreprise_qui_stockait/">[discussion on reddit]</a> <a href="https://linuxfr.org/users/tkr/liens/conservation-des-mots-de-passe-clients-en-clair-la-cnil-prononce-une-sanction-de-5-millions-d-euros">[discussion on linuxfr]</a></span>
-
-## 17 November 2026
-
-### [Processing of personal data by Europol: the Court of Justice confirms that the EDPS action against the amendment of the Europol regulation is inadmissible](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260165en.pdf)
-
-<span class="news-item__source">curia.europa.eu</span> The Court of Justice upheld the dismissal of the EDPS's challenge to rules letting Europol keep uncategorised personal data, finding the EDPS lacked standing.
-
-### [Open Letter: EDRi warns of EU's undemocratic attempt to introduce surveillance in satellite-based communications](https://edri.org/our-work/open-letter-edri-warns-of-eus-undemocratic-attempt-to-introduce-surveillance-in-satellite-based-communications/)
-
-<span class="news-item__source">edri.org</span> EDRi urged MEPs and the Council to drop powers letting the Commission impose data retention on satellite operators via comitology in the Digital Networks Act.
-
-### [Irish regulator stops X training AI with data gathered by agents](https://www.politico.eu/article/x-stops-training-ai-with-agents-data-after-ireland-intervened/)
-
-<span class="news-item__source">politico.eu</span> Ireland's DPC got X to suspend training AI on third-party personal data its Grok agent began collecting in late October, a first GDPR test case for AI-agent data.
