@@ -8,9 +8,23 @@ prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">515 stories on European law, technology regulation and digital rights, latest from 9 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">519 stories on European law, technology regulation and digital rights, latest from 10 December 2026. Every headline links to the original source.</p>
+
+## 10 December 2026
+
+### [Competition: the Court confirms the legality of the requests for information sent by the Commission to Meta in the context of two investigations concerning Facebook](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf)
+
+<span class="news-item__source">curia.europa.eu</span> The CJEU dismissed Meta's appeals, ruling the Commission may demand internal documents found via keyword searches even if most prove irrelevant, with safeguards for personal data.
+
+### [Commission welcomes political agreement laying foundation for a digital euro](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481)
+
+<span class="news-item__source">ec.europa.eu</span> Parliament and Council agreed the digital euro framework and cash legal-tender rules, letting the ECB issue a digital euro with offline, cash-like privacy payments. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europe/comments/1yhdbuf/eu_agrees_on_deal_to_create_a_digital_version_of/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/255458/eu-wil-alleen-pinnen-verbieden-en-sluit-akkoord-over-digitale-euro.html">[discussion on tweakers]</a></span>
 
 ## 9 December 2026
+
+### [Targeted advertising on Facebook and Instagram: The General Court upholds a decision of the European Data Protection Board (EDPB) concerning Meta as lawful](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf)
+
+<span class="news-item__source">curia.europa.eu</span> The General Court dismissed Meta's challenge, confirming the EDPB could impose an EEA-wide ban on using contract or legitimate interest as the basis for behavioural ads. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europeanunion/comments/1ygn1cb/meta_loses_court_fight_against_eu_ban_on_targeted/">[discussion on reddit]</a> <a href="https://news.ycombinator.com/item?id=50827440">[discussion on hn]</a></span>
 
 ### [Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law](https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/)
 
@@ -88,20 +102,6 @@ next = "/page/2/"
 
 ## 3 December 2026
 
-### [DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203)
+### [Staking dreigt nu ook Takeaway.com "verzelfstandigt" (Takeaway.com swaps Belgian temp couriers for self-employed riders)](https://www.retaildetail.be/nl/news/food/staking-dreigt-nu-ook-takeaway-com-verzelfstandigt/)
 
-<span class="news-item__source">dfs.ny.gov</span> New York's DFS issued an RFI asking banks, fintechs and AI developers how consumer-facing AI agents use data, act for customers and handle cybersecurity, to shape future rules.
-
-### [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)
-
-<span class="news-item__source">ec.europa.eu</span> The Commission preliminarily found Meta failed to assess and mitigate scam ads on Facebook and Instagram, citing weak fake-account detection; fines can reach 6% of turnover.
-
-### [AMLA publishes findings on the Central Contact Point framework](https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en)
-
-<span class="news-item__source">amla.europa.eu</span> AMLA found the central contact point regime for cross-border e-money, payment and crypto firms broadly effective but unevenly applied; findings feed RTS due in 2028.
-
-## 2 December 2026
-
-### [To influencere skal fjerne indhold med deres børn (Danish DPA orders two influencers to remove content showing their children)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/dec/to-influencere-skal-fjerne-indhold-med-deres-boern)
-
-<span class="news-item__source">datatilsynet.dk</span> Datatilsynet ordered two influencers to delete posts showing their children, finding no Article 6 GDPR basis; parents' consent was invalid given their own commercial interest.
+<span class="news-item__source">retaildetail.be</span> Takeaway.com is replacing its Belgian agency couriers with self-employed riders, citing flexibility; the union BTB-ABVV threatens strikes.

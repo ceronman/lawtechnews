@@ -9,7 +9,25 @@ prev = "/page/2/"
 next = "/page/4/"
 +++
 
+## 29 November 2026
+
+### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
+
+<span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
+
 ## 27 November 2026
+
+### [UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws](https://www.reuters.com/legal/government/uks-entain-unit-agrees-pay-123-million-for-breaching-australian-anti-money-2026-11-27/)
+
+<span class="news-item__source">reuters.com</span> Entain's Australian arm agreed a preliminary A$185m civil penalty with AUSTRAC for AML/CTF Act breaches from 2018 to 2024; the Federal Court must still approve it.
+
+### [Ordonanță de urgență privind munca pe platforme digitale (Romania publishes its Platform Work Directive transposition draft)](https://mmuncii.gov.ro/ordonanta-de-urgenta-privind-munca-pe-platforme-digitale/)
+
+<span class="news-item__source">mmuncii.gov.ro</span> Romania's labour ministry tabled an emergency ordinance covering platforms and their intermediaries, with fines up to 200,000 lei; comments closed 4 December.
+
+### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
+
+<span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
 
 ### [Japan to Revise AI Law to Introduce Penalties](https://www.nippon.com/en/articles/-/58131)
 
@@ -78,21 +96,3 @@ next = "/page/4/"
 ### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
 
 <span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
-
-## 24 November 2026
-
-### [Temporary, Limited Exceptive Relief for Certain Bank Secrecy Act and Corporate Transparency Act Submissions (FinCEN cyber incident)](https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-bank-secrecy-act-corporate-transparency-act-submissions)
-
-<span class="news-item__source">fincen.gov</span> FinCEN took systems offline after unauthorized access to part of its network, which holds banks' suspicious activity reports, and extended some BSA filing deadlines to 30 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50638276">[discussion on hn]</a> <a href="https://www.reddit.com/r/technology/comments/1y5dur0/treasurys_fincen_takes_systems_offline_after/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/AMLCompliance/comments/1y5gng7/fincen_breach/">[discussion on reddit]</a></span>
-
-### [Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban (German consumer federation sues Meta and Ray-Ban over smart glasses)](https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban)
-
-<span class="news-item__source">vzbv.de</span> vzbv sued Luxottica at the Kammergericht for not warning Ray-Ban Meta buyers they become GDPR controllers when filming bystanders, and began proceedings against Meta.
-
-### [Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns](https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns)
-
-<span class="news-item__source">oag.ca.gov</span> 42 attorneys general asked a US bankruptcy court to block Character.AI's 1 December auction of chats from 21 million accounts, 2.1 million of them minors', with no privacy duties on the buyer. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50641464">[discussion on hn]</a></span>
-
-### [As Consumers Begin Their Holiday Shopping Season, Governor Hochul Signs Five-Year Ban on AI Chatbot Toys](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot)
-
-<span class="news-item__source">governor.ny.gov</span> New York banned making and selling toys with built-in AI chatbots for five years from early 2027, with Attorney General fines up to $15,000 a day per violation. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50635246">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50644909">[discussion on hn]</a> <a href="https://www.reddit.com/r/UpliftingNews/comments/1y52w8v/new_york_bans_talking_ai_stuffed_animals_and/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y62cm6/new_york_just_banned_talking_toys_that_run_on_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/nottheonion/comments/1y58dbq/new_york_bans_talking_ai_stuffed_animals_and/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/accelerate/comments/1y6ieg3/new_york_has_introduced_a_fiveyear_ban_on_the/">[discussion on reddit]</a> <a href="https://slashdot.org/story/26/11/25/0455230/new-york-bans-ai-toys-for-5-years">[discussion on slashdot]</a></span>

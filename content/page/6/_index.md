@@ -11,6 +11,22 @@ next = "/page/7/"
 
 ## 13 November 2026
 
+### [Remarks by President António Costa at the press conference following the informal meeting of Heads of State or Government of 13 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/11/13/remarks-by-president-antonio-costa-at-the-press-conference-following-the-informal-meeting-of-heads-of-state-or-government-of-13-november-2026/)
+
+<span class="news-item__source">consilium.europa.eu</span> EU leaders held their first in-depth AI debate in Dublin, backing more investment and global AI governance; AI will headline the 2027 Social Summit. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europe/comments/1xv91ko/godfather_of_ai_to_warn_eu_leaders_it_could_kill/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technews/comments/1xvqdhu/godfather_of_ai_to_warn_eu_leaders_it_could_kill/">[discussion on reddit]</a></span>
+
+### [Prudential Authority imposes administrative sanctions on The Standard Bank of South Africa Limited](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/sanction-sbsa)
+
+<span class="news-item__source">resbank.co.za</span> South Africa's Prudential Authority fined Standard Bank R17m (R5m suspended) under the FIC Act after it skipped customer due diligence on 34% of sampled money-transfer files. <span class="news-item__discussions"><a href="https://mybroadband.co.za/forum/threads/standard-bank-hit-with-r17-million-fine.1351028/">[discussion on mybroadband]</a> <a href="https://mybroadband.co.za/forum/threads/standard-bank-hit-with-a-r17-million-fine-and-administrative-sanctions.1350907/">[discussion on mybroadband]</a></span>
+
+### [Prezydent podpisał sześć ustaw, jedną zawetował (Polish President vetoes second DSA implementation bill)](https://www.prezydent.pl/prawo/ustawy-zawetowane/prezydent-podpisal-szesc-ustaw-jedna-zawetowal,129977)
+
+<span class="news-item__source">prezydent.pl</span> Poland's President Nawrocki vetoed the second DSA implementation bill over administrative blocking of illegal content, including whole domains, calling it preventive censorship. <span class="news-item__discussions"><a href="https://www.reddit.com/r/poland/comments/1xw0erl/polish_president_vetoes_law_on_blocking_illegal/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/Polskimem/comments/1xweluj/prezydent_karol_nawrocki_og%C5%82osi%C5%82_weto_wobec/">[discussion on reddit]</a> <a href="https://wykop.pl/link/8047767/nawrocki-zawetowal-druga-ustawe-wdrazajaca-dsa-o-blokowaniu-tresci">[discussion on wykop]</a> <a href="https://wykop.pl/link/8047601/weto-prezydenta-nawrockiego-chodzi-o-blokowanie-tresci-w-internecie">[discussion on wykop]</a></span>
+
+### [Microsoft outage renews European calls to detox from US tech](https://www.politico.eu/article/microsoft-outage-renews-european-calls-to-detox-from-us-tech/)
+
+<span class="news-item__source">politico.eu</span> A near-24-hour Microsoft 365 outage in 74 countries led MEPs, Macron and SME groups to demand EU digital sovereignty and procurement favouring European tech. <span class="news-item__discussions"><a href="https://www.reddit.com/r/EUnews/comments/1xvkr0e/microsoft_outage_renews_european_calls_to_detox/">[discussion on reddit]</a></span>
+
 ### [EDPS supports EU KIDS Act aims and calls for safety by design for all users](https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users_en)
 
 <span class="news-item__source">edps.europa.eu</span> The EDPS backed the KIDS Act but said age checks should apply only once privacy-preserving tools exist EU-wide, and urged one GDPR age of digital consent.
@@ -80,21 +96,3 @@ next = "/page/7/"
 ### [Five States Join FTC Lawsuit Alleging Hims and Hers Engaged in Deceptive and Unlawful Privacy Practices](https://www.ftc.gov/news-events/news/press-releases/2026/11/five-states-join-ftc-lawsuit-alleging-hims-hers-engaged-deceptive-unlawful-privacy-practices)
 
 <span class="news-item__source">ftc.gov</span> Arizona, Florida, Nebraska, Ohio and Wisconsin joined the FTC's suit alleging Hims & Hers shared customers' health data with Meta and Snap despite privacy promises.
-
-### [FINMA publishes partially revised FINMA Anti-Money Laundering Ordinance](https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/)
-
-<span class="news-item__source">finma.ch</span> FINMA finalised its revised Anti-Money Laundering Ordinance, aligning it with the amended AMLA ahead of Switzerland's FATF evaluation; it takes effect on 1 January 2027.
-
-### [Commission invites views on draft revised election guidelines under Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-invites-views-draft-revised-election-guidelines-under-digital-services-act)
-
-<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a consultation until 23 November on revised DSA election guidelines for VLOPs, adding measures on generative AI, recommender systems and candidate protection.
-
-### [Alvorlig kritik af brug af lokationsdata i indkøbsapps (Danish DPA criticises Coop and Meny apps over location data)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-brug-af-lokationsdata-i-indkoebsapps)
-
-<span class="news-item__source">datatilsynet.dk</span> Datatilsynet seriously criticised Coop and Dagrofa for reading shoppers' phone location in scan-and-pay apps without consent; Coop's red "Accept all" cookie button also failed. No fines.
-
-## 9 November 2026
-
-### [PLFSS 2027 : un amendement du gouvernement propose le rattachement des livreurs et chauffeurs VTC à la branche AT-MP](https://www.aefinfo.fr/depeche/759950-plfss-2027-un-amendement-du-gouvernement-propose-le-rattachement-des-livreurs-et-chauffeurs-vtc-a-la-branche-at-mp)
-
-<span class="news-item__source">aefinfo.fr</span> France's government tabled a Senate amendment to the 2027 social security bill making platform riders and VTC drivers compulsorily covered by the work-accident branch.

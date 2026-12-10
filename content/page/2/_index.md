@@ -9,7 +9,25 @@ prev = "/"
 next = "/page/3/"
 +++
 
+## 3 December 2026
+
+### [DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203)
+
+<span class="news-item__source">dfs.ny.gov</span> New York's DFS issued an RFI asking banks, fintechs and AI developers how consumer-facing AI agents use data, act for customers and handle cybersecurity, to shape future rules.
+
+### [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission preliminarily found Meta failed to assess and mitigate scam ads on Facebook and Instagram, citing weak fake-account detection; fines can reach 6% of turnover.
+
+### [AMLA publishes findings on the Central Contact Point framework](https://www.amla.europa.eu/amla-publishes-findings-central-contact-point-framework_en)
+
+<span class="news-item__source">amla.europa.eu</span> AMLA found the central contact point regime for cross-border e-money, payment and crypto firms broadly effective but unevenly applied; findings feed RTS due in 2028.
+
 ## 2 December 2026
+
+### [To influencere skal fjerne indhold med deres børn (Danish DPA orders two influencers to remove content showing their children)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/dec/to-influencere-skal-fjerne-indhold-med-deres-boern)
+
+<span class="news-item__source">datatilsynet.dk</span> Datatilsynet ordered two influencers to delete posts showing their children, finding no Article 6 GDPR basis; parents' consent was invalid given their own commercial interest.
 
 ### [Template for Cross-Regulatory Cooperation Agreements (EDPB final version)](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements_en)
 
@@ -78,23 +96,3 @@ next = "/page/3/"
 ### [AI Act Article 5: Prohibited AI practices (nudifier and CSAM bans apply from 2 December 2026)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)
 
 <span class="news-item__source">ai-act-service-desk.ec.europa.eu</span> From 2 December the AI Act bans AI systems that generate non-consensual intimate images or CSAM without reliable safeguards; fines reach €35m or 7% of turnover.
-
-## 29 November 2026
-
-### [Pavel Durov: Spain's regulator is investigating Telegram under the GDPR](https://t.me/durov/578)
-
-<span class="news-item__source">t.me</span> Durov said a Spanish regulator is probing whether Telegram breached the GDPR by sending all Spanish users a February message opposing Sánchez's social media rules.
-
-## 27 November 2026
-
-### [UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws](https://www.reuters.com/legal/government/uks-entain-unit-agrees-pay-123-million-for-breaching-australian-anti-money-2026-11-27/)
-
-<span class="news-item__source">reuters.com</span> Entain's Australian arm agreed a preliminary A$185m civil penalty with AUSTRAC for AML/CTF Act breaches from 2018 to 2024; the Federal Court must still approve it.
-
-### [Ordonanță de urgență privind munca pe platforme digitale (Romania publishes its Platform Work Directive transposition draft)](https://mmuncii.gov.ro/ordonanta-de-urgenta-privind-munca-pe-platforme-digitale/)
-
-<span class="news-item__source">mmuncii.gov.ro</span> Romania's labour ministry tabled an emergency ordinance covering platforms and their intermediaries, with fines up to 200,000 lei; comments closed 4 December.
-
-### [Ministerstwo poprawia ustawę o platformach. Zmiany po uwagach pracodawców (Poland publishes second draft of its Platform Work Act)](https://www.pulshr.pl/prawo-pracy/ministerstwo-poprawia-ustawe-o-platformach-zmiany-po-uwagach-pracodawcow,123577.html)
-
-<span class="news-item__source">pulshr.pl</span> Poland's labour ministry published a second Platform Work Act draft, giving platforms 7 days to report workers to the labour inspectorate and suspending its rulings on appeal.
