@@ -4,10 +4,32 @@ template = "index.html"
 
 [extra]
 page_num = 4
-page_count = 26
+page_count = 27
 prev = "/page/3/"
 next = "/page/5/"
 +++
+
+## 25 November 2026
+
+### [Home Office reprimanded after personal information failings at UK border](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/home-office-reprimanded-after-personal-information-failings-at-uk-border/)
+
+<span class="news-item__source">ico.org.uk</span> The ICO reprimanded the Home Office for launching its Helios border system with no way to fix inaccurate records; about 5,000 wrong entries were later removed.
+
+### [Compte rendu du Conseil des ministres du 25 novembre 2026 (France tables EU-law adaptation bill covering AI Act, EMFA and EHDS)](https://www.elysee.fr/emmanuel-macron/2026/11/25/compte-rendu-du-conseil-des-ministres-du-25-novembre-2026)
+
+<span class="news-item__source">elysee.fr</span> France's cabinet adopted a bill aligning national law with 54 EU texts, including AI Act delegated acts, ARCOM enforcement of the Media Freedom Act and European Health Data Space governance.
+
+### [Commission proposes Quantum Act and new Sovereign Tech Equity Fund](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2567)
+
+<span class="news-item__source">ec.europa.eu</span> The Commission proposed a Quantum Act coordinating the EU's move to post-quantum cryptography via readiness monitoring and procurement safeguards, plus a Sovereign Tech Equity Fund.
+
+### [Chat control: Council seeks to bypass EU lawmakers on mass surveillance](https://www.heise.de/en/news/Chat-control-Council-seeks-to-bypass-EU-lawmakers-on-mass-surveillance-11538195.html)
+
+<span class="news-item__source">heise.de</span> A leaked German cable shows Ireland's Council presidency wants to bypass Parliament's shadow rapporteurs via group leaders; Coreper sets a mandate on 2 December for an 8 December trilogue. <span class="news-item__discussions"><a href="https://www.heise.de/forum/heise-online/Kommentare/Chatkontrolle-Irische-Ratspraesidentschaft-plant-Umgehung-der-EU-Parlamentarier/forum-594659/comment/">[discussion on heise forum]</a></span>
+
+### [Australia's Digital Duty of Care becomes law](https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law)
+
+<span class="news-item__source">minister.infrastructure.gov.au</span> Parliament passed the Digital Duty of Care, requiring platforms and AI chatbots to prevent foreseeable harms, with fines up to 5% of global turnover or A$109.2m. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50639332">[discussion on hn]</a> <a href="https://www.reddit.com/r/neoliberal/comments/1y531rl/australia_passes_law_forcing_internet_platforms/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/artificial/comments/1y5dyd5/well_australia_has_just_put_big_tech_on_notice/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms">[discussion on slashdot]</a></span>
 
 ## 24 November 2026
 
@@ -80,23 +102,3 @@ next = "/page/5/"
 ### [UK court confirms existence of government surveillance order against Apple](https://www.computerweekly.com/news/366654729/UK-court-confirms-existence-of-government-surveillance-order-against-Apple)
 
 <span class="news-item__source">computerweekly.com</span> The Investigatory Powers Tribunal rejected the Home Office's secrecy claim over its Apple encryption order, so Apple's challenge can now be argued largely in open court. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50573872">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50562208">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1y0cdvq/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/unitedkingdom/comments/1y0cjhy/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/technology/comments/1y0xjt4/uk_government_forced_to_disclose_secret_apple/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/ukpolitics/comments/1y0c7zt/uk_government_forced_to_admit_it_issued_apple_a/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/apple/comments/1y0dwyu/uk_loses_secrecy_fight_over_apple_backdoor_order/">[discussion on reddit]</a> <a href="https://yro.slashdot.org/story/26/11/20/0129229/uk-government-forced-to-disclose-secret-apple-backdoor-order">[discussion on slashdot]</a></span>
-
-### [Online Safety Amendment (Digital Duty of Care) Bill 2026 – Senate committee report](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/DigitalDutyofCare48P)
-
-<span class="news-item__source">aph.gov.au</span> An Australian Senate committee backed the Digital Duty of Care Bill but urged a private right to sue platforms and a carve-out for low-risk websites.
-
-### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
-
-<span class="news-item__source">edri.org</span> 100 organisations warned EU lawmakers that the Digital Omnibus's GDPR and ePrivacy changes, including legitimate interest for AI training, amount to deregulation.
-
-### [Final Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking)
-
-<span class="news-item__source">dol.gov</span> The US Labor Department replaced its 2024 worker-status test with a control and profit-or-loss focus, making it easier to class gig and platform workers as contractors. <span class="news-item__discussions"><a href="https://www.reddit.com/r/WhatTrumpHasDone/comments/1y0sw2a/trump_administration_makes_it_easier_for/">[discussion on reddit]</a></span>
-
-### [EU Commission hit by large-scale cyberattack with data leakage unknown](https://www.euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown)
-
-<span class="news-item__source">euronews.com</span> An AI-assisted attack using the ARTEX tool knocked Commission HR and health-insurance systems offline for days; CERT-EU and the EDPS are assessing whether staff data leaked. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50558903">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1y0buwh/eu_targeted_by_cyber_attack_using_ai_no_one_is/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y04e3v/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/geopolitics/comments/1y04fwi/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/cybersecurity/comments/1y0dtq9/european_commission_hit_by_cyberattack_that_may/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html">[discussion on tweakers]</a></span>
-
-### [Blue Ocean International Bank Pleads Guilty to Conspiracy to Violate the Bank Secrecy Act](https://www.justice.gov/usao-sdfl/pr/blue-ocean-international-bank-pleads-guilty-conspiracy-violate-bank-secrecy-act)
-
-<span class="news-item__source">justice.gov</span> The Puerto Rico bank admitted deliberately not filing suspicious activity reports from 2016 to 2022 despite a regulator's consent order, and will forfeit nearly $3.63m.

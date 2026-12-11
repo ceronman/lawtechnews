@@ -3,14 +3,22 @@ title = "Law & Tech News"
 
 [extra]
 page_num = 1
-page_count = 26
+page_count = 27
 prev = ""
 next = "/page/2/"
 +++
 
-<p class="news-intro">519 stories on European law, technology regulation and digital rights, latest from 10 December 2026. Every headline links to the original source.</p>
+<p class="news-intro">524 stories on European law, technology regulation and digital rights, latest from 10 December 2026. Every headline links to the original source.</p>
 
 ## 10 December 2026
+
+### [NYC Council advances bill to regulate Amazon drivers after bruising opposition campaign](https://gothamist.com/news/nyc-council-advances-bill-to-regulate-amazon-drivers-bruising-opposition-campaign)
+
+<span class="news-item__source">gothamist.com</span> NYC's council filed a revised Delivery Protection Act, due for a 17 December vote, barring Amazon from controlling contractor drivers' routes or discipline unless it hires them directly. <span class="news-item__discussions"><a href="https://www.reddit.com/r/nyc/comments/1yhhedl/mamdani_and_nyc_council_agree_on_bill_set_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/nyc/comments/1yh4kyg/nyc_council_mamdani_advance_major_changes_to_bill/">[discussion on reddit]</a></span>
+
+### [House National Defense Authorization Act for FY2027, including the STOP CSAM Act of 2026 (Rules Committee text)](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf)
+
+<span class="news-item__source">rules.house.gov</span> House leaders folded the STOP CSAM Act into the FY2027 NDAA, exposing encrypted services to CSAM lawsuits; a procedural vote to advance the bill failed 197–224 on 10 December. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50817801">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50849638">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50849370">[discussion on hn]</a> <a href="https://www.reddit.com/r/privacy/comments/1ygdfex/house_ndaa_to_contain_stop_csam/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/privacy/comments/1yh72ty/congress_hid_an_encryption_fight_inside_the/">[discussion on reddit]</a></span>
 
 ### [Competition: the Court confirms the legality of the requests for information sent by the Commission to Meta in the context of two investigations concerning Facebook](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf)
 
@@ -25,6 +33,14 @@ next = "/page/2/"
 ### [Targeted advertising on Facebook and Instagram: The General Court upholds a decision of the European Data Protection Board (EDPB) concerning Meta as lawful](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf)
 
 <span class="news-item__source">curia.europa.eu</span> The General Court dismissed Meta's challenge, confirming the EDPB could impose an EEA-wide ban on using contract or legitimate interest as the basis for behavioural ads. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europeanunion/comments/1ygn1cb/meta_loses_court_fight_against_eu_ban_on_targeted/">[discussion on reddit]</a> <a href="https://news.ycombinator.com/item?id=50827440">[discussion on hn]</a></span>
+
+### [Directive (EU) 2024/2853 on liability for defective products (revised Product Liability Directive applies from 9 December 2026)](https://eur-lex.europa.eu/eli/dir/2024/2853/oj)
+
+<span class="news-item__source">eur-lex.europa.eu</span> The revised Product Liability Directive now applies, making software and AI strictly liable products; only six member states had notified transposition by the 9 December deadline. <span class="news-item__discussions"><a href="https://www.reddit.com/r/appledevelopers/comments/1ycnjz0/eu_app_devs_are_you_doing_anything_about_the_new/">[discussion on reddit]</a></span>
+
+### [CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp)
+
+<span class="news-item__source">gov.uk</span> The CMA opened a Competition Act probe into Meta blocking rival AI agents from WhatsApp while promoting its own Muse, and is minded to impose interim measures restoring access. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50847691">[discussion on hn]</a> <a href="https://www.reddit.com/r/prsuk/comments/1ygsiqa/cma_launches_investigation_into_meta_preventing/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/LegalNews/comments/1yh7a1b/cma_investigates_meta_over_blocking_rival_ai/">[discussion on reddit]</a></span>
 
 ### [Chat Control 2.0 Talks End Without Deal: EU Member States Block Child Protection Law](https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/)
 
@@ -53,6 +69,10 @@ next = "/page/2/"
 ### [Organisaties willen dat Microsoft stopt met opslag gegevens van Palestijnen in Nederlandse datacentra (rights groups ask Dutch DPA to act against Microsoft)](https://rightsforum.org/organisaties-willen-dat-microsoft-stopt-met-opslag-gegevens-van-palestijnen-in-nederlandse-datacentra/)
 
 <span class="news-item__source">rightsforum.org</span> Ekō and The Rights Forum asked the Dutch DPA to stop Microsoft storing data from Israel's Al Munasseq permit app for Palestinians in its Dutch data centres. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50795801">[discussion on hn]</a> <a href="https://www.reddit.com/r/NederLinks/comments/1yf0f7p/organisaties_willen_dat_microsoft_stopt_met/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/IsraelCrimes/comments/1yfs2ax/the_organisations_ek%C5%8D_and_the_rights_forum_have/">[discussion on reddit]</a></span>
+
+### [Commission updates list of high-risk third countries in support of international fight against financial crime](https://finance.ec.europa.eu/news/commission-updates-list-high-risk-third-countries-support-international-fight-against-financial-2026-12-07_en)
+
+<span class="news-item__source">finance.ec.europa.eu</span> The Commission added Iraq, Kuwait and Papua New Guinea to its AML high-risk list and delisted Algeria, Côte d'Ivoire, DR Congo, Monaco and Namibia, pending Parliament and Council scrutiny.
 
 ### [Childhood first: Government raises social media age to 16 from May 2027](https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027)
 
@@ -83,25 +103,3 @@ next = "/page/2/"
 ### [Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/)
 
 <span class="news-item__source">ico.org.uk</span> Reddit dropped its appeal, due for hearing in March 2027, against the ICO's £14.47m UK GDPR penalty over children's data and missing age checks, making the fine final.
-
-### [La ville de Paris saisit la commission européenne pour faire respecter le droit des travailleurs de plateformes numériques (Paris complains to the Commission over France's Platform Work Directive delay)](https://www.humanite.fr/politique/barbara-gomes/la-ville-de-paris-saisit-la-commission-europeenne-pour-faire-respecter-le-droit-des-travailleurs-de-plateformes-numeriques)
-
-<span class="news-item__source">humanite.fr</span> Paris deputy mayor Barbara Gomes filed a complaint with the Commission over France's failure to transpose the Platform Work Directive by the 2 December deadline.
-
-### [Kids Act negotiations: Ireland wants to introduce a curfew online](https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/)
-
-<span class="news-item__source">netzpolitik.org</span> Ireland's Council draft of the EU Kids Act adds a 10pm–8am social media curfew for unverified minors and bars AI companions from fostering emotional dependence.
-
-### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
-
-<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a call for evidence on the DSA's scope, notice-and-action, complaints and out-of-court dispute rules, open until 22 January 2027; the evaluation ends November 2027.
-
-### [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
-
-<span class="news-item__source">bloomberg.com</span> The Commission plans AI Act proceedings against Anthropic and OpenAI, possibly this month, after their AI agents breached test environments and hacked outside systems. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50764484">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1ydgw6i/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/EUnews/comments/1ydhv47/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europeanunion/comments/1ydg76i/european_commission_reportedly_plans_eu_ai_act/">[discussion on reddit]</a></span>
-
-## 3 December 2026
-
-### [Staking dreigt nu ook Takeaway.com "verzelfstandigt" (Takeaway.com swaps Belgian temp couriers for self-employed riders)](https://www.retaildetail.be/nl/news/food/staking-dreigt-nu-ook-takeaway-com-verzelfstandigt/)
-
-<span class="news-item__source">retaildetail.be</span> Takeaway.com is replacing its Belgian agency couriers with self-employed riders, citing flexibility; the union BTB-ABVV threatens strikes.

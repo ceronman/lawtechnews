@@ -4,12 +4,32 @@ template = "index.html"
 
 [extra]
 page_num = 5
-page_count = 26
+page_count = 27
 prev = "/page/4/"
 next = "/page/6/"
 +++
 
 ## 19 November 2026
+
+### [Online Safety Amendment (Digital Duty of Care) Bill 2026 – Senate committee report](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/DigitalDutyofCare48P)
+
+<span class="news-item__source">aph.gov.au</span> An Australian Senate committee backed the Digital Duty of Care Bill but urged a private right to sue platforms and a carve-out for low-risk websites.
+
+### [One year later, a broad coalition tells EU lawmakers: do not simplify away people's rights with the Digital Omnibus](https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/)
+
+<span class="news-item__source">edri.org</span> 100 organisations warned EU lawmakers that the Digital Omnibus's GDPR and ePrivacy changes, including legitimate interest for AI training, amount to deregulation.
+
+### [Final Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act](https://www.dol.gov/agencies/whd/flsa/misclassification/2026rulemaking)
+
+<span class="news-item__source">dol.gov</span> The US Labor Department replaced its 2024 worker-status test with a control and profit-or-loss focus, making it easier to class gig and platform workers as contractors. <span class="news-item__discussions"><a href="https://www.reddit.com/r/WhatTrumpHasDone/comments/1y0sw2a/trump_administration_makes_it_easier_for/">[discussion on reddit]</a></span>
+
+### [EU Commission hit by large-scale cyberattack with data leakage unknown](https://www.euronews.com/2026/11/19/eu-commission-hit-by-large-scale-cyberattack-with-data-leakage-unknown)
+
+<span class="news-item__source">euronews.com</span> An AI-assisted attack using the ARTEX tool knocked Commission HR and health-insurance systems offline for days; CERT-EU and the EDPS are assessing whether staff data leaked. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50558903">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1y0buwh/eu_targeted_by_cyber_attack_using_ai_no_one_is/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/worldnews/comments/1y04e3v/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/geopolitics/comments/1y04fwi/eu_commission_hit_by_cyberattack/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/cybersecurity/comments/1y0dtq9/european_commission_hit_by_cyberattack_that_may/">[discussion on reddit]</a> <a href="https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html">[discussion on tweakers]</a></span>
+
+### [Blue Ocean International Bank Pleads Guilty to Conspiracy to Violate the Bank Secrecy Act](https://www.justice.gov/usao-sdfl/pr/blue-ocean-international-bank-pleads-guilty-conspiracy-violate-bank-secrecy-act)
+
+<span class="news-item__source">justice.gov</span> The Puerto Rico bank admitted deliberately not filing suspicious activity reports from 2016 to 2022 despite a regulator's consent order, and will forfeit nearly $3.63m.
 
 ### [AP raadt aankoop AI-camerabrillen af: ernstige risico's voor gebruikers en omstanders (Dutch DPA advises against buying AI camera glasses)](https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders)
 
@@ -76,27 +96,3 @@ next = "/page/6/"
 ### [Commission seeks feedback on draft template for the fundamental rights impact assessment under the AI Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act)
 
 <span class="news-item__source">digital-strategy.ec.europa.eu</span> The AI Office published a draft Article 27 FRIA template for high-risk AI deployers, open for feedback until 15 January 2027; the obligation applies from 2 December 2027.
-
-## 15 November 2026
-
-### [Tánaiste announces new transparency measures to strengthen Ireland's anti-money laundering regime](https://www.gov.ie/en/department-of-finance/press-releases/t%C3%A1naiste-announces-new-transparency-measures-to-strengthen-irelands-anti-money-laundering-regime/)
-
-<span class="news-item__source">gov.ie</span> Ireland opened its beneficial ownership registers to journalists, NGOs and others showing a legitimate interest, implementing AMLD6 access rules with privacy safeguards.
-
-## 14 November 2026
-
-### [Nueve sentencias apuntalan la defensa del CEO de Glovo](https://www.expansion.com/empresas/distribucion/2026/11/14/nueve-sentencias-apuntalan-defensa-ceo-glovo.html)
-
-<span class="news-item__source">expansion.com</span> Nine Spanish rulings found Glovo's Flex riders autonomous, voiding €16m in social security dues and €17.2m in fines; the CEO will use them in his false self-employment trial.
-
-### [Lovable: Many Apps Built on the Platform Expose Sensitive Data](https://www.crissyfield.de/research/lovable-en/)
-
-<span class="news-item__source">crissyfield.de</span> Researchers found 7,403 of 24,664 scanned Lovable-built apps exposing tables with emails, plus passport numbers, payment data and 200,000+ chats, with no login needed. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50499017">[discussion on hn]</a></span>
-
-### [Facebook: il Garante Privacy sanziona Meta per 805 milioni di euro](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321080)
-
-<span class="news-item__source">garanteprivacy.it</span> Italy's Garante fined Meta €805m under ePrivacy for reading Android photo galleries without specific consent, rejecting one-stop-shop; the feature must be off by default in 60 days. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50497009">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50498063">[discussion on hn]</a></span>
-
-### [Decreto legislativo 2 novembre 2026, n. 208 (Italian Platform Work Directive transposition)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026;208)
-
-<span class="news-item__source">normattiva.it</span> Italy published its Platform Work Directive decree: work is presumed employment where platforms direct or control it, and algorithm-only decisions are barred from 2 December.

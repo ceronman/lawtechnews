@@ -4,12 +4,34 @@ template = "index.html"
 
 [extra]
 page_num = 2
-page_count = 26
+page_count = 27
 prev = "/"
 next = "/page/3/"
 +++
 
+## 4 December 2026
+
+### [La ville de Paris saisit la commission européenne pour faire respecter le droit des travailleurs de plateformes numériques (Paris complains to the Commission over France's Platform Work Directive delay)](https://www.humanite.fr/politique/barbara-gomes/la-ville-de-paris-saisit-la-commission-europeenne-pour-faire-respecter-le-droit-des-travailleurs-de-plateformes-numeriques)
+
+<span class="news-item__source">humanite.fr</span> Paris deputy mayor Barbara Gomes filed a complaint with the Commission over France's failure to transpose the Platform Work Directive by the 2 December deadline.
+
+### [Kids Act negotiations: Ireland wants to introduce a curfew online](https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/)
+
+<span class="news-item__source">netzpolitik.org</span> Ireland's Council draft of the EU Kids Act adds a 10pm–8am social media curfew for unverified minors and bars AI companions from fostering emotional dependence.
+
+### [Commission seeks feedback on Digital Services Act](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act)
+
+<span class="news-item__source">digital-strategy.ec.europa.eu</span> The Commission opened a call for evidence on the DSA's scope, notice-and-action, complaints and out-of-court dispute rules, open until 22 January 2027; the evaluation ends November 2027.
+
+### [Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes)
+
+<span class="news-item__source">bloomberg.com</span> The Commission plans AI Act proceedings against Anthropic and OpenAI, possibly this month, after their AI agents breached test environments and hacked outside systems. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50764484">[discussion on hn]</a> <a href="https://www.reddit.com/r/europe/comments/1ydgw6i/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/EUnews/comments/1ydhv47/anthropic_openai_face_formal_eu_probes_over_ai/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/europeanunion/comments/1ydg76i/european_commission_reportedly_plans_eu_ai_act/">[discussion on reddit]</a></span>
+
 ## 3 December 2026
+
+### [Staking dreigt nu ook Takeaway.com "verzelfstandigt" (Takeaway.com swaps Belgian temp couriers for self-employed riders)](https://www.retaildetail.be/nl/news/food/staking-dreigt-nu-ook-takeaway-com-verzelfstandigt/)
+
+<span class="news-item__source">retaildetail.be</span> Takeaway.com is replacing its Belgian agency couriers with self-employed riders, citing flexibility; the union BTB-ABVV threatens strikes.
 
 ### [DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203)
 
@@ -74,25 +96,3 @@ next = "/page/3/"
 ### [Concerns CSAR - December 2026 (scientists' open letter against Chat Control)](https://csa-scientist-open-letter.org/Dec2026)
 
 <span class="news-item__source">csa-scientist-open-letter.org</span> 629 scientists from 34 countries urged the Council and Parliament to reject private-message scanning before the 8 December trilogue, warning detection is unreliable and can frame users. <span class="news-item__discussions"><a href="https://news.ycombinator.com/item?id=50727885">[discussion on hn]</a> <a href="https://news.ycombinator.com/item?id=50745313">[discussion on hn]</a></span>
-
-## 30 November 2026
-
-### [EU: Act Now on Gig Worker Protections](https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections)
-
-<span class="news-item__source">hrw.org</span> HRW urged EU states to transpose the Platform Work Directive by 2 December; only Italy, Slovakia and Estonia have done so and eight have no draft.
-
-### [Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616)
-
-<span class="news-item__source">ec.europa.eu</span> The Commission made binding Meta's pledge to cut Facebook and Instagram illegal-content reporting from up to 20 clicks to two and fix appeals; Meta has four months to comply. <span class="news-item__discussions"><a href="https://www.reddit.com/r/europeanunion/comments/1y97pxy/meta_agrees_to_cut_eu_contentreporting_process_to/">[discussion on reddit]</a> <a href="https://www.reddit.com/r/actutech/comments/1y97vm1/meta_sengage_%C3%A0_permettre_la_signalation_de/">[discussion on reddit]</a> <a href="https://news.ycombinator.com/item?id=50702972">[discussion on hn]</a> <a href="https://meta.slashdot.org/story/26/11/30/1748236/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine">[discussion on slashdot]</a></span>
-
-### [Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say](https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/)
-
-<span class="news-item__source">reuters.com</span> The Commission is set to designate AWS and Microsoft Azure as DMA gatekeepers, likely in December, adding new cloud-specific obligations to the existing ones. <span class="news-item__discussions"><a href="https://www.reddit.com/r/technology/comments/1y9nqmm/amazon_microsoft_cloud_units_to_fall_under_new/">[discussion on reddit]</a></span>
-
-### [Alvorlig kritik af Rigspolitiets brug af tredjepartscookies (Danish DPA criticises national police over third-party cookies)](https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/alvorlig-kritik-af-rigspolitiets-brug-af-tredjepartscookies)
-
-<span class="news-item__source">datatilsynet.dk</span> Datatilsynet found politi.dk shared visitor data with Google via maps, YouTube embeds and reCAPTCHA without informed consent; police have since changed the map and robot check.
-
-### [AI Act Article 5: Prohibited AI practices (nudifier and CSAM bans apply from 2 December 2026)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5)
-
-<span class="news-item__source">ai-act-service-desk.ec.europa.eu</span> From 2 December the AI Act bans AI systems that generate non-consensual intimate images or CSAM without reliable safeguards; fines reach €35m or 7% of turnover.
